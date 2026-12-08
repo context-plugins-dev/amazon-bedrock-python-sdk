@@ -1,0 +1,21 @@
+from __future__ import annotations
+
+from pydantic import Field
+from typing_extensions import NotRequired, TypedDict
+
+from ..core import UNSET, Optional, SdkBaseModel
+from .s3_location import S3Location, S3LocationDict
+
+
+class AudioSource(SdkBaseModel):
+    """Exactly one member is set."""
+
+    bytes_: Optional[str] = Field(default=UNSET, alias="bytes")
+    """Audio data encoded in base64."""
+
+    s3_location: Optional[S3Location] = Field(default=UNSET, alias="s3Location")
+
+
+class AudioSourceDict(TypedDict):
+    bytes_: NotRequired[str]
+    s3_location: NotRequired[S3LocationDict]

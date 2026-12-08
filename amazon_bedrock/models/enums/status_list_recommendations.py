@@ -1,0 +1,19 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class StatusListRecommendations(str, Enum):
+    PENDING = "PENDING"
+    IN_PROGRESS = "IN_PROGRESS"
+    COMPLETED = "COMPLETED"
+    FAILED = "FAILED"
+    DELETING = "DELETING"
+
+    __str__ = str.__str__
+
+
+StatusListRecommendationsOrStr: TypeAlias = Annotated[
+    StatusListRecommendations | str, open_enum_validator(StatusListRecommendations)
+]

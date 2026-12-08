@@ -1,0 +1,2031 @@
+from .add_dataset_examples_error import AddDatasetExamplesErrorBody, add_dataset_examples_error_mapper
+from .agentic_retrieve_stream_error import AgenticRetrieveStreamErrorBody, agentic_retrieve_stream_error_mapper
+from .apply_guardrail_error import ApplyGuardrailErrorBody, apply_guardrail_error_mapper
+from .associate_agent_collaborator_error import (
+    AssociateAgentCollaboratorErrorBody,
+    associate_agent_collaborator_error_mapper,
+)
+from .associate_agent_knowledge_base_error import (
+    AssociateAgentKnowledgeBaseErrorBody,
+    associate_agent_knowledge_base_error_mapper,
+)
+from .batch_create_memory_records_error import (
+    BatchCreateMemoryRecordsErrorBody,
+    batch_create_memory_records_error_mapper,
+)
+from .batch_delete_advanced_prompt_optimization_job_error import (
+    BatchDeleteAdvancedPromptOptimizationJobErrorBody,
+    batch_delete_advanced_prompt_optimization_job_error_mapper,
+)
+from .batch_delete_evaluation_job_error import (
+    BatchDeleteEvaluationJobErrorBody,
+    batch_delete_evaluation_job_error_mapper,
+)
+from .batch_delete_memory_records_error import (
+    BatchDeleteMemoryRecordsErrorBody,
+    batch_delete_memory_records_error_mapper,
+)
+from .batch_put_gateway_rate_limits_error import (
+    BatchPutGatewayRateLimitsErrorBody,
+    batch_put_gateway_rate_limits_error_mapper,
+)
+from .batch_update_memory_records_error import (
+    BatchUpdateMemoryRecordsErrorBody,
+    batch_update_memory_records_error_mapper,
+)
+from .cancel_automated_reasoning_policy_build_workflow_error import (
+    CancelAutomatedReasoningPolicyBuildWorkflowErrorBody,
+    cancel_automated_reasoning_policy_build_workflow_error_mapper,
+)
+from .check_ingested_document_acl_error import (
+    CheckIngestedDocumentAclErrorBody,
+    check_ingested_document_acl_error_mapper,
+)
+from .complete_resource_token_auth_error import (
+    CompleteResourceTokenAuthErrorBody,
+    complete_resource_token_auth_error_mapper,
+)
+from .converse_error import ConverseErrorBody, converse_error_mapper
+from .converse_stream_error import ConverseStreamErrorBody, converse_stream_error_mapper
+from .copy_blueprint_stage_error import CopyBlueprintStageErrorBody, copy_blueprint_stage_error_mapper
+from .count_tokens_error import CountTokensErrorBody, count_tokens_error_mapper
+from .create_ab_test_error import CreateAbTestErrorBody, create_ab_test_error_mapper
+from .create_advanced_prompt_optimization_job_error import (
+    CreateAdvancedPromptOptimizationJobErrorBody,
+    create_advanced_prompt_optimization_job_error_mapper,
+)
+from .create_agent_action_group_error import CreateAgentActionGroupErrorBody, create_agent_action_group_error_mapper
+from .create_agent_alias_error import CreateAgentAliasErrorBody, create_agent_alias_error_mapper
+from .create_agent_error import CreateAgentErrorBody, create_agent_error_mapper
+from .create_agent_runtime_endpoint_error import (
+    CreateAgentRuntimeEndpointErrorBody,
+    create_agent_runtime_endpoint_error_mapper,
+)
+from .create_agent_runtime_error import CreateAgentRuntimeErrorBody, create_agent_runtime_error_mapper
+from .create_api_key_credential_provider_error import (
+    CreateApiKeyCredentialProviderErrorBody,
+    create_api_key_credential_provider_error_mapper,
+)
+from .create_automated_reasoning_policy_error import (
+    CreateAutomatedReasoningPolicyErrorBody,
+    create_automated_reasoning_policy_error_mapper,
+)
+from .create_automated_reasoning_policy_test_case_error import (
+    CreateAutomatedReasoningPolicyTestCaseErrorBody,
+    create_automated_reasoning_policy_test_case_error_mapper,
+)
+from .create_automated_reasoning_policy_version2_error import (
+    CreateAutomatedReasoningPolicyVersion2ErrorBody,
+    create_automated_reasoning_policy_version2_error_mapper,
+)
+from .create_automated_reasoning_policy_version_error import (
+    CreateAutomatedReasoningPolicyVersionErrorBody,
+    create_automated_reasoning_policy_version_error_mapper,
+)
+from .create_blueprint_error import CreateBlueprintErrorBody, create_blueprint_error_mapper
+from .create_blueprint_version_error import CreateBlueprintVersionErrorBody, create_blueprint_version_error_mapper
+from .create_browser_error import CreateBrowserErrorBody, create_browser_error_mapper
+from .create_browser_profile_error import CreateBrowserProfileErrorBody, create_browser_profile_error_mapper
+from .create_capacity_provider_error import CreateCapacityProviderErrorBody, create_capacity_provider_error_mapper
+from .create_code_interpreter_error import CreateCodeInterpreterErrorBody, create_code_interpreter_error_mapper
+from .create_configuration_bundle_error import (
+    CreateConfigurationBundleErrorBody,
+    create_configuration_bundle_error_mapper,
+)
+from .create_consent_portal_error import CreateConsentPortalErrorBody, create_consent_portal_error_mapper
+from .create_custom_model_deployment_error import (
+    CreateCustomModelDeploymentErrorBody,
+    create_custom_model_deployment_error_mapper,
+)
+from .create_custom_model_error import CreateCustomModelErrorBody, create_custom_model_error_mapper
+from .create_data_automation_library_error import (
+    CreateDataAutomationLibraryErrorBody,
+    create_data_automation_library_error_mapper,
+)
+from .create_data_automation_project_error import (
+    CreateDataAutomationProjectErrorBody,
+    create_data_automation_project_error_mapper,
+)
+from .create_data_source_error import CreateDataSourceErrorBody, create_data_source_error_mapper
+from .create_dataset_error import CreateDatasetErrorBody, create_dataset_error_mapper
+from .create_dataset_version_error import CreateDatasetVersionErrorBody, create_dataset_version_error_mapper
+from .create_evaluation_job_error import CreateEvaluationJobErrorBody, create_evaluation_job_error_mapper
+from .create_evaluator_error import CreateEvaluatorErrorBody, create_evaluator_error_mapper
+from .create_event_error import CreateEventErrorBody, create_event_error_mapper
+from .create_flow_alias_error import CreateFlowAliasErrorBody, create_flow_alias_error_mapper
+from .create_flow_error import CreateFlowErrorBody, create_flow_error_mapper
+from .create_flow_version_error import CreateFlowVersionErrorBody, create_flow_version_error_mapper
+from .create_foundation_model_agreement_error import (
+    CreateFoundationModelAgreementErrorBody,
+    create_foundation_model_agreement_error_mapper,
+)
+from .create_gateway_error import CreateGatewayErrorBody, create_gateway_error_mapper
+from .create_gateway_rate_limit_error import CreateGatewayRateLimitErrorBody, create_gateway_rate_limit_error_mapper
+from .create_gateway_rule_error import CreateGatewayRuleErrorBody, create_gateway_rule_error_mapper
+from .create_gateway_target_error import CreateGatewayTargetErrorBody, create_gateway_target_error_mapper
+from .create_guardrail_error import CreateGuardrailErrorBody, create_guardrail_error_mapper
+from .create_guardrail_version_error import CreateGuardrailVersionErrorBody, create_guardrail_version_error_mapper
+from .create_harness_endpoint_error import CreateHarnessEndpointErrorBody, create_harness_endpoint_error_mapper
+from .create_harness_error import CreateHarnessErrorBody, create_harness_error_mapper
+from .create_inference_profile_error import CreateInferenceProfileErrorBody, create_inference_profile_error_mapper
+from .create_invocation_error import CreateInvocationErrorBody, create_invocation_error_mapper
+from .create_knowledge_base_error import CreateKnowledgeBaseErrorBody, create_knowledge_base_error_mapper
+from .create_marketplace_model_endpoint_error import (
+    CreateMarketplaceModelEndpointErrorBody,
+    create_marketplace_model_endpoint_error_mapper,
+)
+from .create_memory_error import CreateMemoryErrorBody, create_memory_error_mapper
+from .create_model_copy_job_error import CreateModelCopyJobErrorBody, create_model_copy_job_error_mapper
+from .create_model_customization_job_error import (
+    CreateModelCustomizationJobErrorBody,
+    create_model_customization_job_error_mapper,
+)
+from .create_model_import_job_error import CreateModelImportJobErrorBody, create_model_import_job_error_mapper
+from .create_model_invocation_job_error import (
+    CreateModelInvocationJobErrorBody,
+    create_model_invocation_job_error_mapper,
+)
+from .create_oauth2_credential_provider_error import (
+    CreateOauth2CredentialProviderErrorBody,
+    create_oauth2_credential_provider_error_mapper,
+)
+from .create_online_evaluation_config_error import (
+    CreateOnlineEvaluationConfigErrorBody,
+    create_online_evaluation_config_error_mapper,
+)
+from .create_payment_connector_error import CreatePaymentConnectorErrorBody, create_payment_connector_error_mapper
+from .create_payment_credential_provider_error import (
+    CreatePaymentCredentialProviderErrorBody,
+    create_payment_credential_provider_error_mapper,
+)
+from .create_payment_instrument_error import CreatePaymentInstrumentErrorBody, create_payment_instrument_error_mapper
+from .create_payment_manager_error import CreatePaymentManagerErrorBody, create_payment_manager_error_mapper
+from .create_payment_session_error import CreatePaymentSessionErrorBody, create_payment_session_error_mapper
+from .create_policy_engine_error import CreatePolicyEngineErrorBody, create_policy_engine_error_mapper
+from .create_policy_error import CreatePolicyErrorBody, create_policy_error_mapper
+from .create_prompt_error import CreatePromptErrorBody, create_prompt_error_mapper
+from .create_prompt_router_error import CreatePromptRouterErrorBody, create_prompt_router_error_mapper
+from .create_prompt_version_error import CreatePromptVersionErrorBody, create_prompt_version_error_mapper
+from .create_provisioned_model_throughput2_error import (
+    CreateProvisionedModelThroughput2ErrorBody,
+    create_provisioned_model_throughput2_error_mapper,
+)
+from .create_provisioned_model_throughput_error import (
+    CreateProvisionedModelThroughputErrorBody,
+    create_provisioned_model_throughput_error_mapper,
+)
+from .create_registry_error import CreateRegistryErrorBody, create_registry_error_mapper
+from .create_registry_record_error import CreateRegistryRecordErrorBody, create_registry_record_error_mapper
+from .create_retrieval_instruction_error import (
+    CreateRetrievalInstructionErrorBody,
+    create_retrieval_instruction_error_mapper,
+)
+from .create_retrieval_instruction_version_error import (
+    CreateRetrievalInstructionVersionErrorBody,
+    create_retrieval_instruction_version_error_mapper,
+)
+from .create_session_error import CreateSessionErrorBody, create_session_error_mapper
+from .create_vpc_configuration_error import CreateVpcConfigurationErrorBody, create_vpc_configuration_error_mapper
+from .create_workload_identity_error import CreateWorkloadIdentityErrorBody, create_workload_identity_error_mapper
+from .delete_ab_test_error import DeleteAbTestErrorBody, delete_ab_test_error_mapper
+from .delete_agent_action_group_error import DeleteAgentActionGroupErrorBody, delete_agent_action_group_error_mapper
+from .delete_agent_alias_error import DeleteAgentAliasErrorBody, delete_agent_alias_error_mapper
+from .delete_agent_error import DeleteAgentErrorBody, delete_agent_error_mapper
+from .delete_agent_memory_error import DeleteAgentMemoryErrorBody, delete_agent_memory_error_mapper
+from .delete_agent_runtime_endpoint_error import (
+    DeleteAgentRuntimeEndpointErrorBody,
+    delete_agent_runtime_endpoint_error_mapper,
+)
+from .delete_agent_runtime_error import DeleteAgentRuntimeErrorBody, delete_agent_runtime_error_mapper
+from .delete_agent_version_error import DeleteAgentVersionErrorBody, delete_agent_version_error_mapper
+from .delete_api_key_credential_provider_error import (
+    DeleteApiKeyCredentialProviderErrorBody,
+    delete_api_key_credential_provider_error_mapper,
+)
+from .delete_automated_reasoning_policy_build_workflow_error import (
+    DeleteAutomatedReasoningPolicyBuildWorkflowErrorBody,
+    delete_automated_reasoning_policy_build_workflow_error_mapper,
+)
+from .delete_automated_reasoning_policy_error import (
+    DeleteAutomatedReasoningPolicyErrorBody,
+    delete_automated_reasoning_policy_error_mapper,
+)
+from .delete_automated_reasoning_policy_test_case_error import (
+    DeleteAutomatedReasoningPolicyTestCaseErrorBody,
+    delete_automated_reasoning_policy_test_case_error_mapper,
+)
+from .delete_batch_evaluation_error import DeleteBatchEvaluationErrorBody, delete_batch_evaluation_error_mapper
+from .delete_blueprint_error import DeleteBlueprintErrorBody, delete_blueprint_error_mapper
+from .delete_browser_error import DeleteBrowserErrorBody, delete_browser_error_mapper
+from .delete_browser_profile_error import DeleteBrowserProfileErrorBody, delete_browser_profile_error_mapper
+from .delete_capacity_provider_error import DeleteCapacityProviderErrorBody, delete_capacity_provider_error_mapper
+from .delete_capacity_provider_session_error import (
+    DeleteCapacityProviderSessionErrorBody,
+    delete_capacity_provider_session_error_mapper,
+)
+from .delete_code_interpreter_error import DeleteCodeInterpreterErrorBody, delete_code_interpreter_error_mapper
+from .delete_configuration_bundle_error import (
+    DeleteConfigurationBundleErrorBody,
+    delete_configuration_bundle_error_mapper,
+)
+from .delete_consent_portal_error import DeleteConsentPortalErrorBody, delete_consent_portal_error_mapper
+from .delete_custom_model_deployment_error import (
+    DeleteCustomModelDeploymentErrorBody,
+    delete_custom_model_deployment_error_mapper,
+)
+from .delete_custom_model_error import DeleteCustomModelErrorBody, delete_custom_model_error_mapper
+from .delete_data_automation_library_error import (
+    DeleteDataAutomationLibraryErrorBody,
+    delete_data_automation_library_error_mapper,
+)
+from .delete_data_automation_project_error import (
+    DeleteDataAutomationProjectErrorBody,
+    delete_data_automation_project_error_mapper,
+)
+from .delete_data_source_error import DeleteDataSourceErrorBody, delete_data_source_error_mapper
+from .delete_dataset_error import DeleteDatasetErrorBody, delete_dataset_error_mapper
+from .delete_dataset_examples_error import DeleteDatasetExamplesErrorBody, delete_dataset_examples_error_mapper
+from .delete_enforced_guardrail_configuration_error import (
+    DeleteEnforcedGuardrailConfigurationErrorBody,
+    delete_enforced_guardrail_configuration_error_mapper,
+)
+from .delete_evaluator_error import DeleteEvaluatorErrorBody, delete_evaluator_error_mapper
+from .delete_event_error import DeleteEventErrorBody, delete_event_error_mapper
+from .delete_flow_alias_error import DeleteFlowAliasErrorBody, delete_flow_alias_error_mapper
+from .delete_flow_error import DeleteFlowErrorBody, delete_flow_error_mapper
+from .delete_flow_version_error import DeleteFlowVersionErrorBody, delete_flow_version_error_mapper
+from .delete_foundation_model_agreement_error import (
+    DeleteFoundationModelAgreementErrorBody,
+    delete_foundation_model_agreement_error_mapper,
+)
+from .delete_gateway_error import DeleteGatewayErrorBody, delete_gateway_error_mapper
+from .delete_gateway_rate_limit_error import DeleteGatewayRateLimitErrorBody, delete_gateway_rate_limit_error_mapper
+from .delete_gateway_rule_error import DeleteGatewayRuleErrorBody, delete_gateway_rule_error_mapper
+from .delete_gateway_target_error import DeleteGatewayTargetErrorBody, delete_gateway_target_error_mapper
+from .delete_guardrail_error import DeleteGuardrailErrorBody, delete_guardrail_error_mapper
+from .delete_harness_endpoint_error import DeleteHarnessEndpointErrorBody, delete_harness_endpoint_error_mapper
+from .delete_harness_error import DeleteHarnessErrorBody, delete_harness_error_mapper
+from .delete_imported_model_error import DeleteImportedModelErrorBody, delete_imported_model_error_mapper
+from .delete_inference_profile_error import DeleteInferenceProfileErrorBody, delete_inference_profile_error_mapper
+from .delete_knowledge_base_documents_error import (
+    DeleteKnowledgeBaseDocumentsErrorBody,
+    delete_knowledge_base_documents_error_mapper,
+)
+from .delete_knowledge_base_error import DeleteKnowledgeBaseErrorBody, delete_knowledge_base_error_mapper
+from .delete_marketplace_model_endpoint_error import (
+    DeleteMarketplaceModelEndpointErrorBody,
+    delete_marketplace_model_endpoint_error_mapper,
+)
+from .delete_memory_error import DeleteMemoryErrorBody, delete_memory_error_mapper
+from .delete_memory_record_error import DeleteMemoryRecordErrorBody, delete_memory_record_error_mapper
+from .delete_model_invocation_logging_configuration_error import (
+    DeleteModelInvocationLoggingConfigurationErrorBody,
+    delete_model_invocation_logging_configuration_error_mapper,
+)
+from .delete_oauth2_credential_provider_error import (
+    DeleteOauth2CredentialProviderErrorBody,
+    delete_oauth2_credential_provider_error_mapper,
+)
+from .delete_online_evaluation_config_error import (
+    DeleteOnlineEvaluationConfigErrorBody,
+    delete_online_evaluation_config_error_mapper,
+)
+from .delete_payment_connector_error import DeletePaymentConnectorErrorBody, delete_payment_connector_error_mapper
+from .delete_payment_credential_provider_error import (
+    DeletePaymentCredentialProviderErrorBody,
+    delete_payment_credential_provider_error_mapper,
+)
+from .delete_payment_instrument_error import DeletePaymentInstrumentErrorBody, delete_payment_instrument_error_mapper
+from .delete_payment_manager_error import DeletePaymentManagerErrorBody, delete_payment_manager_error_mapper
+from .delete_payment_session_error import DeletePaymentSessionErrorBody, delete_payment_session_error_mapper
+from .delete_policy_engine_error import DeletePolicyEngineErrorBody, delete_policy_engine_error_mapper
+from .delete_policy_error import DeletePolicyErrorBody, delete_policy_error_mapper
+from .delete_prompt_error import DeletePromptErrorBody, delete_prompt_error_mapper
+from .delete_prompt_router_error import DeletePromptRouterErrorBody, delete_prompt_router_error_mapper
+from .delete_provisioned_model_throughput_error import (
+    DeleteProvisionedModelThroughputErrorBody,
+    delete_provisioned_model_throughput_error_mapper,
+)
+from .delete_recommendation_error import DeleteRecommendationErrorBody, delete_recommendation_error_mapper
+from .delete_registry_error import DeleteRegistryErrorBody, delete_registry_error_mapper
+from .delete_registry_record_error import DeleteRegistryRecordErrorBody, delete_registry_record_error_mapper
+from .delete_resource_policy_amazon_bedrock_resource_policy_api_error import (
+    DeleteResourcePolicyAmazonBedrockResourcePolicyApiErrorBody,
+    delete_resource_policy_amazon_bedrock_resource_policy_api_error_mapper,
+)
+from .delete_resource_policy_error import DeleteResourcePolicyErrorBody, delete_resource_policy_error_mapper
+from .delete_retrieval_instruction_error import (
+    DeleteRetrievalInstructionErrorBody,
+    delete_retrieval_instruction_error_mapper,
+)
+from .delete_session_error import DeleteSessionErrorBody, delete_session_error_mapper
+from .delete_vpc_configuration_error import DeleteVpcConfigurationErrorBody, delete_vpc_configuration_error_mapper
+from .delete_workload_identity_error import DeleteWorkloadIdentityErrorBody, delete_workload_identity_error_mapper
+from .deregister_marketplace_model_endpoint_error import (
+    DeregisterMarketplaceModelEndpointErrorBody,
+    deregister_marketplace_model_endpoint_error_mapper,
+)
+from .disassociate_agent_collaborator_error import (
+    DisassociateAgentCollaboratorErrorBody,
+    disassociate_agent_collaborator_error_mapper,
+)
+from .disassociate_agent_knowledge_base_error import (
+    DisassociateAgentKnowledgeBaseErrorBody,
+    disassociate_agent_knowledge_base_error_mapper,
+)
+from .end_session_error import EndSessionErrorBody, end_session_error_mapper
+from .evaluate_error import EvaluateErrorBody, evaluate_error_mapper
+from .export_automated_reasoning_policy_version_error import (
+    ExportAutomatedReasoningPolicyVersionErrorBody,
+    export_automated_reasoning_policy_version_error_mapper,
+)
+from .generate_query_error import GenerateQueryErrorBody, generate_query_error_mapper
+from .get_ab_test_error import GetAbTestErrorBody, get_ab_test_error_mapper
+from .get_account_data_retention_error import GetAccountDataRetentionErrorBody, get_account_data_retention_error_mapper
+from .get_advanced_prompt_optimization_job_error import (
+    GetAdvancedPromptOptimizationJobErrorBody,
+    get_advanced_prompt_optimization_job_error_mapper,
+)
+from .get_agent_action_group_error import GetAgentActionGroupErrorBody, get_agent_action_group_error_mapper
+from .get_agent_alias_error import GetAgentAliasErrorBody, get_agent_alias_error_mapper
+from .get_agent_card_error import GetAgentCardErrorBody, get_agent_card_error_mapper
+from .get_agent_collaborator_error import GetAgentCollaboratorErrorBody, get_agent_collaborator_error_mapper
+from .get_agent_error import GetAgentErrorBody, get_agent_error_mapper
+from .get_agent_knowledge_base_error import GetAgentKnowledgeBaseErrorBody, get_agent_knowledge_base_error_mapper
+from .get_agent_memory_error import GetAgentMemoryErrorBody, get_agent_memory_error_mapper
+from .get_agent_runtime_endpoint_error import GetAgentRuntimeEndpointErrorBody, get_agent_runtime_endpoint_error_mapper
+from .get_agent_runtime_error import GetAgentRuntimeErrorBody, get_agent_runtime_error_mapper
+from .get_agent_version_error import GetAgentVersionErrorBody, get_agent_version_error_mapper
+from .get_api_key_credential_provider_error import (
+    GetApiKeyCredentialProviderErrorBody,
+    get_api_key_credential_provider_error_mapper,
+)
+from .get_async_invoke_error import GetAsyncInvokeErrorBody, get_async_invoke_error_mapper
+from .get_automated_reasoning_policy_annotations_error import (
+    GetAutomatedReasoningPolicyAnnotationsErrorBody,
+    get_automated_reasoning_policy_annotations_error_mapper,
+)
+from .get_automated_reasoning_policy_build_workflow_error import (
+    GetAutomatedReasoningPolicyBuildWorkflowErrorBody,
+    get_automated_reasoning_policy_build_workflow_error_mapper,
+)
+from .get_automated_reasoning_policy_build_workflow_result_assets_error import (
+    GetAutomatedReasoningPolicyBuildWorkflowResultAssetsErrorBody,
+    get_automated_reasoning_policy_build_workflow_result_assets_error_mapper,
+)
+from .get_automated_reasoning_policy_error import (
+    GetAutomatedReasoningPolicyErrorBody,
+    get_automated_reasoning_policy_error_mapper,
+)
+from .get_automated_reasoning_policy_next_scenario_error import (
+    GetAutomatedReasoningPolicyNextScenarioErrorBody,
+    get_automated_reasoning_policy_next_scenario_error_mapper,
+)
+from .get_automated_reasoning_policy_test_case_error import (
+    GetAutomatedReasoningPolicyTestCaseErrorBody,
+    get_automated_reasoning_policy_test_case_error_mapper,
+)
+from .get_automated_reasoning_policy_test_result_error import (
+    GetAutomatedReasoningPolicyTestResultErrorBody,
+    get_automated_reasoning_policy_test_result_error_mapper,
+)
+from .get_batch_evaluation_error import GetBatchEvaluationErrorBody, get_batch_evaluation_error_mapper
+from .get_blueprint_error import GetBlueprintErrorBody, get_blueprint_error_mapper
+from .get_blueprint_optimization_status_error import (
+    GetBlueprintOptimizationStatusErrorBody,
+    get_blueprint_optimization_status_error_mapper,
+)
+from .get_browser_error import GetBrowserErrorBody, get_browser_error_mapper
+from .get_browser_profile_error import GetBrowserProfileErrorBody, get_browser_profile_error_mapper
+from .get_browser_session_error import GetBrowserSessionErrorBody, get_browser_session_error_mapper
+from .get_capacity_provider_error import GetCapacityProviderErrorBody, get_capacity_provider_error_mapper
+from .get_code_interpreter_error import GetCodeInterpreterErrorBody, get_code_interpreter_error_mapper
+from .get_code_interpreter_session_error import (
+    GetCodeInterpreterSessionErrorBody,
+    get_code_interpreter_session_error_mapper,
+)
+from .get_configuration_bundle_error import GetConfigurationBundleErrorBody, get_configuration_bundle_error_mapper
+from .get_configuration_bundle_version_error import (
+    GetConfigurationBundleVersionErrorBody,
+    get_configuration_bundle_version_error_mapper,
+)
+from .get_consent_portal_error import GetConsentPortalErrorBody, get_consent_portal_error_mapper
+from .get_custom_model_deployment_error import (
+    GetCustomModelDeploymentErrorBody,
+    get_custom_model_deployment_error_mapper,
+)
+from .get_custom_model_error import GetCustomModelErrorBody, get_custom_model_error_mapper
+from .get_data_automation_library_entity_error import (
+    GetDataAutomationLibraryEntityErrorBody,
+    get_data_automation_library_entity_error_mapper,
+)
+from .get_data_automation_library_error import (
+    GetDataAutomationLibraryErrorBody,
+    get_data_automation_library_error_mapper,
+)
+from .get_data_automation_library_ingestion_job_error import (
+    GetDataAutomationLibraryIngestionJobErrorBody,
+    get_data_automation_library_ingestion_job_error_mapper,
+)
+from .get_data_automation_project_error import (
+    GetDataAutomationProjectErrorBody,
+    get_data_automation_project_error_mapper,
+)
+from .get_data_automation_status_error import GetDataAutomationStatusErrorBody, get_data_automation_status_error_mapper
+from .get_data_source_error import GetDataSourceErrorBody, get_data_source_error_mapper
+from .get_dataset_error import GetDatasetErrorBody, get_dataset_error_mapper
+from .get_document_content_error import GetDocumentContentErrorBody, get_document_content_error_mapper
+from .get_evaluation_job_error import GetEvaluationJobErrorBody, get_evaluation_job_error_mapper
+from .get_evaluator_error import GetEvaluatorErrorBody, get_evaluator_error_mapper
+from .get_event_error import GetEventErrorBody, get_event_error_mapper
+from .get_execution_flow_snapshot_error import (
+    GetExecutionFlowSnapshotErrorBody,
+    get_execution_flow_snapshot_error_mapper,
+)
+from .get_flow_alias_error import GetFlowAliasErrorBody, get_flow_alias_error_mapper
+from .get_flow_error import GetFlowErrorBody, get_flow_error_mapper
+from .get_flow_execution_error import GetFlowExecutionErrorBody, get_flow_execution_error_mapper
+from .get_flow_version_error import GetFlowVersionErrorBody, get_flow_version_error_mapper
+from .get_foundation_model_availability_error import (
+    GetFoundationModelAvailabilityErrorBody,
+    get_foundation_model_availability_error_mapper,
+)
+from .get_foundation_model_error import GetFoundationModelErrorBody, get_foundation_model_error_mapper
+from .get_gateway_error import GetGatewayErrorBody, get_gateway_error_mapper
+from .get_gateway_rate_limit_error import GetGatewayRateLimitErrorBody, get_gateway_rate_limit_error_mapper
+from .get_gateway_rule_error import GetGatewayRuleErrorBody, get_gateway_rule_error_mapper
+from .get_gateway_target_error import GetGatewayTargetErrorBody, get_gateway_target_error_mapper
+from .get_guardrail_error import GetGuardrailErrorBody, get_guardrail_error_mapper
+from .get_harness_endpoint_error import GetHarnessEndpointErrorBody, get_harness_endpoint_error_mapper
+from .get_harness_error import GetHarnessErrorBody, get_harness_error_mapper
+from .get_imported_model_error import GetImportedModelErrorBody, get_imported_model_error_mapper
+from .get_inference_profile_error import GetInferenceProfileErrorBody, get_inference_profile_error_mapper
+from .get_ingested_document_acl_error import GetIngestedDocumentAclErrorBody, get_ingested_document_acl_error_mapper
+from .get_ingestion_job_error import GetIngestionJobErrorBody, get_ingestion_job_error_mapper
+from .get_invocation_step_error import GetInvocationStepErrorBody, get_invocation_step_error_mapper
+from .get_knowledge_base_documents_error import (
+    GetKnowledgeBaseDocumentsErrorBody,
+    get_knowledge_base_documents_error_mapper,
+)
+from .get_knowledge_base_error import GetKnowledgeBaseErrorBody, get_knowledge_base_error_mapper
+from .get_marketplace_model_endpoint_error import (
+    GetMarketplaceModelEndpointErrorBody,
+    get_marketplace_model_endpoint_error_mapper,
+)
+from .get_memory_error import GetMemoryErrorBody, get_memory_error_mapper
+from .get_memory_record2_error import GetMemoryRecord2ErrorBody, get_memory_record2_error_mapper
+from .get_memory_record_error import GetMemoryRecordErrorBody, get_memory_record_error_mapper
+from .get_model_copy_job_error import GetModelCopyJobErrorBody, get_model_copy_job_error_mapper
+from .get_model_customization_job_error import (
+    GetModelCustomizationJobErrorBody,
+    get_model_customization_job_error_mapper,
+)
+from .get_model_import_job_error import GetModelImportJobErrorBody, get_model_import_job_error_mapper
+from .get_model_invocation_job_error import GetModelInvocationJobErrorBody, get_model_invocation_job_error_mapper
+from .get_model_invocation_logging_configuration_error import (
+    GetModelInvocationLoggingConfigurationErrorBody,
+    get_model_invocation_logging_configuration_error_mapper,
+)
+from .get_oauth2_credential_provider_error import (
+    GetOauth2CredentialProviderErrorBody,
+    get_oauth2_credential_provider_error_mapper,
+)
+from .get_online_evaluation_config_error import (
+    GetOnlineEvaluationConfigErrorBody,
+    get_online_evaluation_config_error_mapper,
+)
+from .get_payment_connector_error import GetPaymentConnectorErrorBody, get_payment_connector_error_mapper
+from .get_payment_credential_provider_error import (
+    GetPaymentCredentialProviderErrorBody,
+    get_payment_credential_provider_error_mapper,
+)
+from .get_payment_instrument_balance_error import (
+    GetPaymentInstrumentBalanceErrorBody,
+    get_payment_instrument_balance_error_mapper,
+)
+from .get_payment_instrument_error import GetPaymentInstrumentErrorBody, get_payment_instrument_error_mapper
+from .get_payment_manager_error import GetPaymentManagerErrorBody, get_payment_manager_error_mapper
+from .get_payment_session_error import GetPaymentSessionErrorBody, get_payment_session_error_mapper
+from .get_policy_engine_error import GetPolicyEngineErrorBody, get_policy_engine_error_mapper
+from .get_policy_engine_summary_error import GetPolicyEngineSummaryErrorBody, get_policy_engine_summary_error_mapper
+from .get_policy_error import GetPolicyErrorBody, get_policy_error_mapper
+from .get_policy_generation_error import GetPolicyGenerationErrorBody, get_policy_generation_error_mapper
+from .get_policy_generation_summary_error import (
+    GetPolicyGenerationSummaryErrorBody,
+    get_policy_generation_summary_error_mapper,
+)
+from .get_policy_summary_error import GetPolicySummaryErrorBody, get_policy_summary_error_mapper
+from .get_prompt_error import GetPromptErrorBody, get_prompt_error_mapper
+from .get_prompt_router_error import GetPromptRouterErrorBody, get_prompt_router_error_mapper
+from .get_provisioned_model_throughput_error import (
+    GetProvisionedModelThroughputErrorBody,
+    get_provisioned_model_throughput_error_mapper,
+)
+from .get_recommendation_error import GetRecommendationErrorBody, get_recommendation_error_mapper
+from .get_registry_error import GetRegistryErrorBody, get_registry_error_mapper
+from .get_registry_record_error import GetRegistryRecordErrorBody, get_registry_record_error_mapper
+from .get_resource_api_key_error import GetResourceApiKeyErrorBody, get_resource_api_key_error_mapper
+from .get_resource_oauth2_token_error import GetResourceOauth2TokenErrorBody, get_resource_oauth2_token_error_mapper
+from .get_resource_payment_token_error import GetResourcePaymentTokenErrorBody, get_resource_payment_token_error_mapper
+from .get_resource_policy1_error import GetResourcePolicy1ErrorBody, get_resource_policy1_error_mapper
+from .get_resource_policy_error import GetResourcePolicyErrorBody, get_resource_policy_error_mapper
+from .get_retrieval_instruction_error import GetRetrievalInstructionErrorBody, get_retrieval_instruction_error_mapper
+from .get_session_error import GetSessionErrorBody, get_session_error_mapper
+from .get_token_vault_error import GetTokenVaultErrorBody, get_token_vault_error_mapper
+from .get_use_case_for_model_access_error import (
+    GetUseCaseForModelAccessErrorBody,
+    get_use_case_for_model_access_error_mapper,
+)
+from .get_vpc_configuration_error import GetVpcConfigurationErrorBody, get_vpc_configuration_error_mapper
+from .get_workload_access_token_error import GetWorkloadAccessTokenErrorBody, get_workload_access_token_error_mapper
+from .get_workload_access_token_for_jwt_error import (
+    GetWorkloadAccessTokenForJwtErrorBody,
+    get_workload_access_token_for_jwt_error_mapper,
+)
+from .get_workload_access_token_for_user_id_error import (
+    GetWorkloadAccessTokenForUserIdErrorBody,
+    get_workload_access_token_for_user_id_error_mapper,
+)
+from .get_workload_identity_error import GetWorkloadIdentityErrorBody, get_workload_identity_error_mapper
+from .ingest_data_error import IngestDataErrorBody, ingest_data_error_mapper
+from .ingest_knowledge_base_documents_error import (
+    IngestKnowledgeBaseDocumentsErrorBody,
+    ingest_knowledge_base_documents_error_mapper,
+)
+from .invoke_agent_error import InvokeAgentErrorBody, invoke_agent_error_mapper
+from .invoke_agent_runtime_command_error import (
+    InvokeAgentRuntimeCommandErrorBody,
+    invoke_agent_runtime_command_error_mapper,
+)
+from .invoke_agent_runtime_error import InvokeAgentRuntimeErrorBody, invoke_agent_runtime_error_mapper
+from .invoke_blueprint_optimization_async_error import (
+    InvokeBlueprintOptimizationAsyncErrorBody,
+    invoke_blueprint_optimization_async_error_mapper,
+)
+from .invoke_browser_error import InvokeBrowserErrorBody, invoke_browser_error_mapper
+from .invoke_code_interpreter_error import InvokeCodeInterpreterErrorBody, invoke_code_interpreter_error_mapper
+from .invoke_data_automation_async_error import (
+    InvokeDataAutomationAsyncErrorBody,
+    invoke_data_automation_async_error_mapper,
+)
+from .invoke_data_automation_error import InvokeDataAutomationErrorBody, invoke_data_automation_error_mapper
+from .invoke_data_automation_library_ingestion_job_error import (
+    InvokeDataAutomationLibraryIngestionJobErrorBody,
+    invoke_data_automation_library_ingestion_job_error_mapper,
+)
+from .invoke_flow_error import InvokeFlowErrorBody, invoke_flow_error_mapper
+from .invoke_guardrail_checks_error import InvokeGuardrailChecksErrorBody, invoke_guardrail_checks_error_mapper
+from .invoke_harness_error import InvokeHarnessErrorBody, invoke_harness_error_mapper
+from .invoke_inline_agent_error import InvokeInlineAgentErrorBody, invoke_inline_agent_error_mapper
+from .invoke_model_error import InvokeModelErrorBody, invoke_model_error_mapper
+from .invoke_model_with_bidirectional_stream_error import (
+    InvokeModelWithBidirectionalStreamErrorBody,
+    invoke_model_with_bidirectional_stream_error_mapper,
+)
+from .invoke_model_with_response_stream_error import (
+    InvokeModelWithResponseStreamErrorBody,
+    invoke_model_with_response_stream_error_mapper,
+)
+from .invoke_web_search_error import InvokeWebSearchErrorBody, invoke_web_search_error_mapper
+from .list_ab_tests_error import ListAbTestsErrorBody, list_ab_tests_error_mapper
+from .list_actors_error import ListActorsErrorBody, list_actors_error_mapper
+from .list_advanced_prompt_optimization_jobs_error import (
+    ListAdvancedPromptOptimizationJobsErrorBody,
+    list_advanced_prompt_optimization_jobs_error_mapper,
+)
+from .list_agent_action_groups_error import ListAgentActionGroupsErrorBody, list_agent_action_groups_error_mapper
+from .list_agent_aliases_error import ListAgentAliasesErrorBody, list_agent_aliases_error_mapper
+from .list_agent_collaborators_error import ListAgentCollaboratorsErrorBody, list_agent_collaborators_error_mapper
+from .list_agent_knowledge_bases_error import ListAgentKnowledgeBasesErrorBody, list_agent_knowledge_bases_error_mapper
+from .list_agent_runtime_endpoints_error import (
+    ListAgentRuntimeEndpointsErrorBody,
+    list_agent_runtime_endpoints_error_mapper,
+)
+from .list_agent_runtime_versions_by_capacity_provider_error import (
+    ListAgentRuntimeVersionsByCapacityProviderErrorBody,
+    list_agent_runtime_versions_by_capacity_provider_error_mapper,
+)
+from .list_agent_runtime_versions_error import (
+    ListAgentRuntimeVersionsErrorBody,
+    list_agent_runtime_versions_error_mapper,
+)
+from .list_agent_runtimes_error import ListAgentRuntimesErrorBody, list_agent_runtimes_error_mapper
+from .list_agent_versions_error import ListAgentVersionsErrorBody, list_agent_versions_error_mapper
+from .list_agents_error import ListAgentsErrorBody, list_agents_error_mapper
+from .list_api_key_credential_providers_error import (
+    ListApiKeyCredentialProvidersErrorBody,
+    list_api_key_credential_providers_error_mapper,
+)
+from .list_async_invokes_error import ListAsyncInvokesErrorBody, list_async_invokes_error_mapper
+from .list_automated_reasoning_policies_error import (
+    ListAutomatedReasoningPoliciesErrorBody,
+    list_automated_reasoning_policies_error_mapper,
+)
+from .list_automated_reasoning_policy_build_workflows_error import (
+    ListAutomatedReasoningPolicyBuildWorkflowsErrorBody,
+    list_automated_reasoning_policy_build_workflows_error_mapper,
+)
+from .list_automated_reasoning_policy_test_cases_error import (
+    ListAutomatedReasoningPolicyTestCasesErrorBody,
+    list_automated_reasoning_policy_test_cases_error_mapper,
+)
+from .list_automated_reasoning_policy_test_results_error import (
+    ListAutomatedReasoningPolicyTestResultsErrorBody,
+    list_automated_reasoning_policy_test_results_error_mapper,
+)
+from .list_batch_evaluations_error import ListBatchEvaluationsErrorBody, list_batch_evaluations_error_mapper
+from .list_blueprints_error import ListBlueprintsErrorBody, list_blueprints_error_mapper
+from .list_browser_profiles_error import ListBrowserProfilesErrorBody, list_browser_profiles_error_mapper
+from .list_browser_sessions_error import ListBrowserSessionsErrorBody, list_browser_sessions_error_mapper
+from .list_browsers_error import ListBrowsersErrorBody, list_browsers_error_mapper
+from .list_capacity_providers_error import ListCapacityProvidersErrorBody, list_capacity_providers_error_mapper
+from .list_code_interpreter_sessions_error import (
+    ListCodeInterpreterSessionsErrorBody,
+    list_code_interpreter_sessions_error_mapper,
+)
+from .list_code_interpreters_error import ListCodeInterpretersErrorBody, list_code_interpreters_error_mapper
+from .list_configuration_bundle_versions_error import (
+    ListConfigurationBundleVersionsErrorBody,
+    list_configuration_bundle_versions_error_mapper,
+)
+from .list_configuration_bundles_error import ListConfigurationBundlesErrorBody, list_configuration_bundles_error_mapper
+from .list_consent_portals_error import ListConsentPortalsErrorBody, list_consent_portals_error_mapper
+from .list_custom_model_deployments_error import (
+    ListCustomModelDeploymentsErrorBody,
+    list_custom_model_deployments_error_mapper,
+)
+from .list_custom_models_error import ListCustomModelsErrorBody, list_custom_models_error_mapper
+from .list_data_automation_libraries_error import (
+    ListDataAutomationLibrariesErrorBody,
+    list_data_automation_libraries_error_mapper,
+)
+from .list_data_automation_library_entities_error import (
+    ListDataAutomationLibraryEntitiesErrorBody,
+    list_data_automation_library_entities_error_mapper,
+)
+from .list_data_automation_library_ingestion_jobs_error import (
+    ListDataAutomationLibraryIngestionJobsErrorBody,
+    list_data_automation_library_ingestion_jobs_error_mapper,
+)
+from .list_data_automation_projects_error import (
+    ListDataAutomationProjectsErrorBody,
+    list_data_automation_projects_error_mapper,
+)
+from .list_data_sources_error import ListDataSourcesErrorBody, list_data_sources_error_mapper
+from .list_dataset_examples_error import ListDatasetExamplesErrorBody, list_dataset_examples_error_mapper
+from .list_dataset_versions_error import ListDatasetVersionsErrorBody, list_dataset_versions_error_mapper
+from .list_datasets_error import ListDatasetsErrorBody, list_datasets_error_mapper
+from .list_enforced_guardrails_configuration_error import (
+    ListEnforcedGuardrailsConfigurationErrorBody,
+    list_enforced_guardrails_configuration_error_mapper,
+)
+from .list_evaluation_jobs_error import ListEvaluationJobsErrorBody, list_evaluation_jobs_error_mapper
+from .list_evaluators_error import ListEvaluatorsErrorBody, list_evaluators_error_mapper
+from .list_events_error import ListEventsErrorBody, list_events_error_mapper
+from .list_flow_aliases_error import ListFlowAliasesErrorBody, list_flow_aliases_error_mapper
+from .list_flow_execution_events_error import ListFlowExecutionEventsErrorBody, list_flow_execution_events_error_mapper
+from .list_flow_executions_error import ListFlowExecutionsErrorBody, list_flow_executions_error_mapper
+from .list_flow_versions_error import ListFlowVersionsErrorBody, list_flow_versions_error_mapper
+from .list_flows_error import ListFlowsErrorBody, list_flows_error_mapper
+from .list_foundation_model_agreement_offers_error import (
+    ListFoundationModelAgreementOffersErrorBody,
+    list_foundation_model_agreement_offers_error_mapper,
+)
+from .list_foundation_models_error import ListFoundationModelsErrorBody, list_foundation_models_error_mapper
+from .list_gateway_rate_limits_error import ListGatewayRateLimitsErrorBody, list_gateway_rate_limits_error_mapper
+from .list_gateway_rules_error import ListGatewayRulesErrorBody, list_gateway_rules_error_mapper
+from .list_gateway_targets_error import ListGatewayTargetsErrorBody, list_gateway_targets_error_mapper
+from .list_gateways_error import ListGatewaysErrorBody, list_gateways_error_mapper
+from .list_guardrails_error import ListGuardrailsErrorBody, list_guardrails_error_mapper
+from .list_harness_endpoints_error import ListHarnessEndpointsErrorBody, list_harness_endpoints_error_mapper
+from .list_harness_versions_error import ListHarnessVersionsErrorBody, list_harness_versions_error_mapper
+from .list_harnesses_error import ListHarnessesErrorBody, list_harnesses_error_mapper
+from .list_imported_models_error import ListImportedModelsErrorBody, list_imported_models_error_mapper
+from .list_inference_profiles_error import ListInferenceProfilesErrorBody, list_inference_profiles_error_mapper
+from .list_ingestion_jobs_error import ListIngestionJobsErrorBody, list_ingestion_jobs_error_mapper
+from .list_invocation_steps_error import ListInvocationStepsErrorBody, list_invocation_steps_error_mapper
+from .list_invocations_error import ListInvocationsErrorBody, list_invocations_error_mapper
+from .list_knowledge_base_documents_error import (
+    ListKnowledgeBaseDocumentsErrorBody,
+    list_knowledge_base_documents_error_mapper,
+)
+from .list_knowledge_bases_error import ListKnowledgeBasesErrorBody, list_knowledge_bases_error_mapper
+from .list_marketplace_model_endpoints_error import (
+    ListMarketplaceModelEndpointsErrorBody,
+    list_marketplace_model_endpoints_error_mapper,
+)
+from .list_memories_error import ListMemoriesErrorBody, list_memories_error_mapper
+from .list_memory_extraction_jobs_error import (
+    ListMemoryExtractionJobsErrorBody,
+    list_memory_extraction_jobs_error_mapper,
+)
+from .list_memory_records_error import ListMemoryRecordsErrorBody, list_memory_records_error_mapper
+from .list_model_copy_jobs_error import ListModelCopyJobsErrorBody, list_model_copy_jobs_error_mapper
+from .list_model_customization_jobs_error import (
+    ListModelCustomizationJobsErrorBody,
+    list_model_customization_jobs_error_mapper,
+)
+from .list_model_import_jobs_error import ListModelImportJobsErrorBody, list_model_import_jobs_error_mapper
+from .list_model_invocation_jobs_error import ListModelInvocationJobsErrorBody, list_model_invocation_jobs_error_mapper
+from .list_oauth2_credential_providers_error import (
+    ListOauth2CredentialProvidersErrorBody,
+    list_oauth2_credential_providers_error_mapper,
+)
+from .list_online_evaluation_configs_error import (
+    ListOnlineEvaluationConfigsErrorBody,
+    list_online_evaluation_configs_error_mapper,
+)
+from .list_payment_connectors_error import ListPaymentConnectorsErrorBody, list_payment_connectors_error_mapper
+from .list_payment_credential_providers_error import (
+    ListPaymentCredentialProvidersErrorBody,
+    list_payment_credential_providers_error_mapper,
+)
+from .list_payment_instruments_error import ListPaymentInstrumentsErrorBody, list_payment_instruments_error_mapper
+from .list_payment_managers_error import ListPaymentManagersErrorBody, list_payment_managers_error_mapper
+from .list_payment_sessions_error import ListPaymentSessionsErrorBody, list_payment_sessions_error_mapper
+from .list_policies_error import ListPoliciesErrorBody, list_policies_error_mapper
+from .list_policy_engine_summaries_error import (
+    ListPolicyEngineSummariesErrorBody,
+    list_policy_engine_summaries_error_mapper,
+)
+from .list_policy_engines_error import ListPolicyEnginesErrorBody, list_policy_engines_error_mapper
+from .list_policy_generation_assets_error import (
+    ListPolicyGenerationAssetsErrorBody,
+    list_policy_generation_assets_error_mapper,
+)
+from .list_policy_generation_summaries_error import (
+    ListPolicyGenerationSummariesErrorBody,
+    list_policy_generation_summaries_error_mapper,
+)
+from .list_policy_generations_error import ListPolicyGenerationsErrorBody, list_policy_generations_error_mapper
+from .list_policy_summaries_error import ListPolicySummariesErrorBody, list_policy_summaries_error_mapper
+from .list_prompt_routers_error import ListPromptRoutersErrorBody, list_prompt_routers_error_mapper
+from .list_prompts_error import ListPromptsErrorBody, list_prompts_error_mapper
+from .list_provisioned_model_throughputs2_error import (
+    ListProvisionedModelThroughputs2ErrorBody,
+    list_provisioned_model_throughputs2_error_mapper,
+)
+from .list_provisioned_model_throughputs_error import (
+    ListProvisionedModelThroughputsErrorBody,
+    list_provisioned_model_throughputs_error_mapper,
+)
+from .list_recommendations_error import ListRecommendationsErrorBody, list_recommendations_error_mapper
+from .list_registries_error import ListRegistriesErrorBody, list_registries_error_mapper
+from .list_registry_records_error import ListRegistryRecordsErrorBody, list_registry_records_error_mapper
+from .list_retrieval_instruction_versions_error import (
+    ListRetrievalInstructionVersionsErrorBody,
+    list_retrieval_instruction_versions_error_mapper,
+)
+from .list_retrieval_instructions_error import (
+    ListRetrievalInstructionsErrorBody,
+    list_retrieval_instructions_error_mapper,
+)
+from .list_sessions_amazon_bedrock_sessions_api_error import (
+    ListSessionsAmazonBedrockSessionsApiErrorBody,
+    list_sessions_amazon_bedrock_sessions_api_error_mapper,
+)
+from .list_sessions_error import ListSessionsErrorBody, list_sessions_error_mapper
+from .list_tags_for_resource_amazon_bedrock_operations_api_error import (
+    ListTagsForResourceAmazonBedrockOperationsApiErrorBody,
+    list_tags_for_resource_amazon_bedrock_operations_api_error_mapper,
+)
+from .list_tags_for_resource_amazon_bedrock_operations_api_post_error import (
+    ListTagsForResourceAmazonBedrockOperationsApiPostErrorBody,
+    list_tags_for_resource_amazon_bedrock_operations_api_post_error_mapper,
+)
+from .list_tags_for_resource_error import ListTagsForResourceErrorBody, list_tags_for_resource_error_mapper
+from .list_vpc_configurations_error import ListVpcConfigurationsErrorBody, list_vpc_configurations_error_mapper
+from .list_workload_identities_error import ListWorkloadIdentitiesErrorBody, list_workload_identities_error_mapper
+from .optimize_prompt_error import OptimizePromptErrorBody, optimize_prompt_error_mapper
+from .prepare_agent_error import PrepareAgentErrorBody, prepare_agent_error_mapper
+from .prepare_flow_error import PrepareFlowErrorBody, prepare_flow_error_mapper
+from .process_payment_error import ProcessPaymentErrorBody, process_payment_error_mapper
+from .put_account_data_retention_error import PutAccountDataRetentionErrorBody, put_account_data_retention_error_mapper
+from .put_enforced_guardrail_configuration_error import (
+    PutEnforcedGuardrailConfigurationErrorBody,
+    put_enforced_guardrail_configuration_error_mapper,
+)
+from .put_invocation_step_error import PutInvocationStepErrorBody, put_invocation_step_error_mapper
+from .put_model_invocation_logging_configuration_error import (
+    PutModelInvocationLoggingConfigurationErrorBody,
+    put_model_invocation_logging_configuration_error_mapper,
+)
+from .put_resource_policy_amazon_bedrock_resource_policy_api_error import (
+    PutResourcePolicyAmazonBedrockResourcePolicyApiErrorBody,
+    put_resource_policy_amazon_bedrock_resource_policy_api_error_mapper,
+)
+from .put_resource_policy_error import PutResourcePolicyErrorBody, put_resource_policy_error_mapper
+from .put_use_case_for_model_access_error import (
+    PutUseCaseForModelAccessErrorBody,
+    put_use_case_for_model_access_error_mapper,
+)
+from .register_marketplace_model_endpoint_error import (
+    RegisterMarketplaceModelEndpointErrorBody,
+    register_marketplace_model_endpoint_error_mapper,
+)
+from .rerank_error import RerankErrorBody, rerank_error_mapper
+from .reset_token_vault_key_material_error import (
+    ResetTokenVaultKeyMaterialErrorBody,
+    reset_token_vault_key_material_error_mapper,
+)
+from .retrieve_and_generate_error import RetrieveAndGenerateErrorBody, retrieve_and_generate_error_mapper
+from .retrieve_and_generate_stream_error import (
+    RetrieveAndGenerateStreamErrorBody,
+    retrieve_and_generate_stream_error_mapper,
+)
+from .retrieve_error import RetrieveErrorBody, retrieve_error_mapper
+from .retrieve_memory_records_error import RetrieveMemoryRecordsErrorBody, retrieve_memory_records_error_mapper
+from .rotate_payment_connector_credentials_error import (
+    RotatePaymentConnectorCredentialsErrorBody,
+    rotate_payment_connector_credentials_error_mapper,
+)
+from .save_browser_session_profile_error import (
+    SaveBrowserSessionProfileErrorBody,
+    save_browser_session_profile_error_mapper,
+)
+from .search_registry_records_error import SearchRegistryRecordsErrorBody, search_registry_records_error_mapper
+from .set_token_vault_cmk_error import SetTokenVaultCmkErrorBody, set_token_vault_cmk_error_mapper
+from .start_async_invoke_error import StartAsyncInvokeErrorBody, start_async_invoke_error_mapper
+from .start_automated_reasoning_policy_build_workflow_error import (
+    StartAutomatedReasoningPolicyBuildWorkflowErrorBody,
+    start_automated_reasoning_policy_build_workflow_error_mapper,
+)
+from .start_automated_reasoning_policy_test_workflow_error import (
+    StartAutomatedReasoningPolicyTestWorkflowErrorBody,
+    start_automated_reasoning_policy_test_workflow_error_mapper,
+)
+from .start_batch_evaluation_error import StartBatchEvaluationErrorBody, start_batch_evaluation_error_mapper
+from .start_browser_session_error import StartBrowserSessionErrorBody, start_browser_session_error_mapper
+from .start_code_interpreter_session_error import (
+    StartCodeInterpreterSessionErrorBody,
+    start_code_interpreter_session_error_mapper,
+)
+from .start_flow_execution_error import StartFlowExecutionErrorBody, start_flow_execution_error_mapper
+from .start_ingestion_job_error import StartIngestionJobErrorBody, start_ingestion_job_error_mapper
+from .start_memory_extraction_job_error import (
+    StartMemoryExtractionJobErrorBody,
+    start_memory_extraction_job_error_mapper,
+)
+from .start_policy_generation_error import StartPolicyGenerationErrorBody, start_policy_generation_error_mapper
+from .start_recommendation_error import StartRecommendationErrorBody, start_recommendation_error_mapper
+from .stop_advanced_prompt_optimization_job_error import (
+    StopAdvancedPromptOptimizationJobErrorBody,
+    stop_advanced_prompt_optimization_job_error_mapper,
+)
+from .stop_batch_evaluation_error import StopBatchEvaluationErrorBody, stop_batch_evaluation_error_mapper
+from .stop_browser_session_error import StopBrowserSessionErrorBody, stop_browser_session_error_mapper
+from .stop_code_interpreter_session_error import (
+    StopCodeInterpreterSessionErrorBody,
+    stop_code_interpreter_session_error_mapper,
+)
+from .stop_evaluation_job_error import StopEvaluationJobErrorBody, stop_evaluation_job_error_mapper
+from .stop_flow_execution_error import StopFlowExecutionErrorBody, stop_flow_execution_error_mapper
+from .stop_ingestion_job_error import StopIngestionJobErrorBody, stop_ingestion_job_error_mapper
+from .stop_model_customization_job_error import (
+    StopModelCustomizationJobErrorBody,
+    stop_model_customization_job_error_mapper,
+)
+from .stop_model_invocation_job_error import StopModelInvocationJobErrorBody, stop_model_invocation_job_error_mapper
+from .stop_runtime_session_error import StopRuntimeSessionErrorBody, stop_runtime_session_error_mapper
+from .submit_registry_record_for_approval_error import (
+    SubmitRegistryRecordForApprovalErrorBody,
+    submit_registry_record_for_approval_error_mapper,
+)
+from .synchronize_gateway_targets_error import (
+    SynchronizeGatewayTargetsErrorBody,
+    synchronize_gateway_targets_error_mapper,
+)
+from .tag_resource_amazon_bedrock_operations_api_error import (
+    TagResourceAmazonBedrockOperationsApiErrorBody,
+    tag_resource_amazon_bedrock_operations_api_error_mapper,
+)
+from .tag_resource_amazon_bedrock_operations_api_variant_dygmkn_error import (
+    TagResourceAmazonBedrockOperationsApiVariantDygmknErrorBody,
+    tag_resource_amazon_bedrock_operations_api_variant_dygmkn_error_mapper,
+)
+from .tag_resource_error import TagResourceErrorBody, tag_resource_error_mapper
+from .untag_resource_amazon_bedrock_operations_api_error import (
+    UntagResourceAmazonBedrockOperationsApiErrorBody,
+    untag_resource_amazon_bedrock_operations_api_error_mapper,
+)
+from .untag_resource_amazon_bedrock_operations_api_post_error import (
+    UntagResourceAmazonBedrockOperationsApiPostErrorBody,
+    untag_resource_amazon_bedrock_operations_api_post_error_mapper,
+)
+from .untag_resource_error import UntagResourceErrorBody, untag_resource_error_mapper
+from .update_ab_test_error import UpdateAbTestErrorBody, update_ab_test_error_mapper
+from .update_agent_action_group_error import UpdateAgentActionGroupErrorBody, update_agent_action_group_error_mapper
+from .update_agent_alias_error import UpdateAgentAliasErrorBody, update_agent_alias_error_mapper
+from .update_agent_collaborator_error import UpdateAgentCollaboratorErrorBody, update_agent_collaborator_error_mapper
+from .update_agent_error import UpdateAgentErrorBody, update_agent_error_mapper
+from .update_agent_knowledge_base_error import (
+    UpdateAgentKnowledgeBaseErrorBody,
+    update_agent_knowledge_base_error_mapper,
+)
+from .update_agent_runtime_endpoint_error import (
+    UpdateAgentRuntimeEndpointErrorBody,
+    update_agent_runtime_endpoint_error_mapper,
+)
+from .update_agent_runtime_error import UpdateAgentRuntimeErrorBody, update_agent_runtime_error_mapper
+from .update_api_key_credential_provider_error import (
+    UpdateApiKeyCredentialProviderErrorBody,
+    update_api_key_credential_provider_error_mapper,
+)
+from .update_automated_reasoning_policy_annotations_error import (
+    UpdateAutomatedReasoningPolicyAnnotationsErrorBody,
+    update_automated_reasoning_policy_annotations_error_mapper,
+)
+from .update_automated_reasoning_policy_error import (
+    UpdateAutomatedReasoningPolicyErrorBody,
+    update_automated_reasoning_policy_error_mapper,
+)
+from .update_automated_reasoning_policy_test_case_error import (
+    UpdateAutomatedReasoningPolicyTestCaseErrorBody,
+    update_automated_reasoning_policy_test_case_error_mapper,
+)
+from .update_blueprint_error import UpdateBlueprintErrorBody, update_blueprint_error_mapper
+from .update_browser_stream_error import UpdateBrowserStreamErrorBody, update_browser_stream_error_mapper
+from .update_capacity_provider_error import UpdateCapacityProviderErrorBody, update_capacity_provider_error_mapper
+from .update_configuration_bundle_error import (
+    UpdateConfigurationBundleErrorBody,
+    update_configuration_bundle_error_mapper,
+)
+from .update_consent_portal_error import UpdateConsentPortalErrorBody, update_consent_portal_error_mapper
+from .update_custom_model_deployment_error import (
+    UpdateCustomModelDeploymentErrorBody,
+    update_custom_model_deployment_error_mapper,
+)
+from .update_data_automation_library_error import (
+    UpdateDataAutomationLibraryErrorBody,
+    update_data_automation_library_error_mapper,
+)
+from .update_data_automation_project_error import (
+    UpdateDataAutomationProjectErrorBody,
+    update_data_automation_project_error_mapper,
+)
+from .update_data_source_error import UpdateDataSourceErrorBody, update_data_source_error_mapper
+from .update_dataset_error import UpdateDatasetErrorBody, update_dataset_error_mapper
+from .update_dataset_examples_error import UpdateDatasetExamplesErrorBody, update_dataset_examples_error_mapper
+from .update_evaluator_error import UpdateEvaluatorErrorBody, update_evaluator_error_mapper
+from .update_flow_alias_error import UpdateFlowAliasErrorBody, update_flow_alias_error_mapper
+from .update_flow_error import UpdateFlowErrorBody, update_flow_error_mapper
+from .update_gateway_error import UpdateGatewayErrorBody, update_gateway_error_mapper
+from .update_gateway_rate_limit_error import UpdateGatewayRateLimitErrorBody, update_gateway_rate_limit_error_mapper
+from .update_gateway_rule_error import UpdateGatewayRuleErrorBody, update_gateway_rule_error_mapper
+from .update_gateway_target_error import UpdateGatewayTargetErrorBody, update_gateway_target_error_mapper
+from .update_guardrail_error import UpdateGuardrailErrorBody, update_guardrail_error_mapper
+from .update_harness_endpoint_error import UpdateHarnessEndpointErrorBody, update_harness_endpoint_error_mapper
+from .update_harness_error import UpdateHarnessErrorBody, update_harness_error_mapper
+from .update_knowledge_base_error import UpdateKnowledgeBaseErrorBody, update_knowledge_base_error_mapper
+from .update_marketplace_model_endpoint_error import (
+    UpdateMarketplaceModelEndpointErrorBody,
+    update_marketplace_model_endpoint_error_mapper,
+)
+from .update_memory_error import UpdateMemoryErrorBody, update_memory_error_mapper
+from .update_oauth2_credential_provider_error import (
+    UpdateOauth2CredentialProviderErrorBody,
+    update_oauth2_credential_provider_error_mapper,
+)
+from .update_online_evaluation_config_error import (
+    UpdateOnlineEvaluationConfigErrorBody,
+    update_online_evaluation_config_error_mapper,
+)
+from .update_payment_connector_error import UpdatePaymentConnectorErrorBody, update_payment_connector_error_mapper
+from .update_payment_credential_provider_error import (
+    UpdatePaymentCredentialProviderErrorBody,
+    update_payment_credential_provider_error_mapper,
+)
+from .update_payment_manager_error import UpdatePaymentManagerErrorBody, update_payment_manager_error_mapper
+from .update_policy_engine_error import UpdatePolicyEngineErrorBody, update_policy_engine_error_mapper
+from .update_policy_error import UpdatePolicyErrorBody, update_policy_error_mapper
+from .update_prompt_error import UpdatePromptErrorBody, update_prompt_error_mapper
+from .update_provisioned_model_throughput_error import (
+    UpdateProvisionedModelThroughputErrorBody,
+    update_provisioned_model_throughput_error_mapper,
+)
+from .update_registry_error import UpdateRegistryErrorBody, update_registry_error_mapper
+from .update_registry_record_error import UpdateRegistryRecordErrorBody, update_registry_record_error_mapper
+from .update_registry_record_status_error import (
+    UpdateRegistryRecordStatusErrorBody,
+    update_registry_record_status_error_mapper,
+)
+from .update_retrieval_instruction_error import (
+    UpdateRetrievalInstructionErrorBody,
+    update_retrieval_instruction_error_mapper,
+)
+from .update_session_error import UpdateSessionErrorBody, update_session_error_mapper
+from .update_workload_identity_error import UpdateWorkloadIdentityErrorBody, update_workload_identity_error_mapper
+from .validate_flow_definition_error import ValidateFlowDefinitionErrorBody, validate_flow_definition_error_mapper
+
+__all__ = [
+    "AddDatasetExamplesErrorBody",
+    "AgenticRetrieveStreamErrorBody",
+    "ApplyGuardrailErrorBody",
+    "AssociateAgentCollaboratorErrorBody",
+    "AssociateAgentKnowledgeBaseErrorBody",
+    "BatchCreateMemoryRecordsErrorBody",
+    "BatchDeleteAdvancedPromptOptimizationJobErrorBody",
+    "BatchDeleteEvaluationJobErrorBody",
+    "BatchDeleteMemoryRecordsErrorBody",
+    "BatchPutGatewayRateLimitsErrorBody",
+    "BatchUpdateMemoryRecordsErrorBody",
+    "CancelAutomatedReasoningPolicyBuildWorkflowErrorBody",
+    "CheckIngestedDocumentAclErrorBody",
+    "CompleteResourceTokenAuthErrorBody",
+    "ConverseErrorBody",
+    "ConverseStreamErrorBody",
+    "CopyBlueprintStageErrorBody",
+    "CountTokensErrorBody",
+    "CreateAbTestErrorBody",
+    "CreateAdvancedPromptOptimizationJobErrorBody",
+    "CreateAgentActionGroupErrorBody",
+    "CreateAgentAliasErrorBody",
+    "CreateAgentErrorBody",
+    "CreateAgentRuntimeEndpointErrorBody",
+    "CreateAgentRuntimeErrorBody",
+    "CreateApiKeyCredentialProviderErrorBody",
+    "CreateAutomatedReasoningPolicyErrorBody",
+    "CreateAutomatedReasoningPolicyTestCaseErrorBody",
+    "CreateAutomatedReasoningPolicyVersion2ErrorBody",
+    "CreateAutomatedReasoningPolicyVersionErrorBody",
+    "CreateBlueprintErrorBody",
+    "CreateBlueprintVersionErrorBody",
+    "CreateBrowserErrorBody",
+    "CreateBrowserProfileErrorBody",
+    "CreateCapacityProviderErrorBody",
+    "CreateCodeInterpreterErrorBody",
+    "CreateConfigurationBundleErrorBody",
+    "CreateConsentPortalErrorBody",
+    "CreateCustomModelDeploymentErrorBody",
+    "CreateCustomModelErrorBody",
+    "CreateDataAutomationLibraryErrorBody",
+    "CreateDataAutomationProjectErrorBody",
+    "CreateDataSourceErrorBody",
+    "CreateDatasetErrorBody",
+    "CreateDatasetVersionErrorBody",
+    "CreateEvaluationJobErrorBody",
+    "CreateEvaluatorErrorBody",
+    "CreateEventErrorBody",
+    "CreateFlowAliasErrorBody",
+    "CreateFlowErrorBody",
+    "CreateFlowVersionErrorBody",
+    "CreateFoundationModelAgreementErrorBody",
+    "CreateGatewayErrorBody",
+    "CreateGatewayRateLimitErrorBody",
+    "CreateGatewayRuleErrorBody",
+    "CreateGatewayTargetErrorBody",
+    "CreateGuardrailErrorBody",
+    "CreateGuardrailVersionErrorBody",
+    "CreateHarnessEndpointErrorBody",
+    "CreateHarnessErrorBody",
+    "CreateInferenceProfileErrorBody",
+    "CreateInvocationErrorBody",
+    "CreateKnowledgeBaseErrorBody",
+    "CreateMarketplaceModelEndpointErrorBody",
+    "CreateMemoryErrorBody",
+    "CreateModelCopyJobErrorBody",
+    "CreateModelCustomizationJobErrorBody",
+    "CreateModelImportJobErrorBody",
+    "CreateModelInvocationJobErrorBody",
+    "CreateOauth2CredentialProviderErrorBody",
+    "CreateOnlineEvaluationConfigErrorBody",
+    "CreatePaymentConnectorErrorBody",
+    "CreatePaymentCredentialProviderErrorBody",
+    "CreatePaymentInstrumentErrorBody",
+    "CreatePaymentManagerErrorBody",
+    "CreatePaymentSessionErrorBody",
+    "CreatePolicyEngineErrorBody",
+    "CreatePolicyErrorBody",
+    "CreatePromptErrorBody",
+    "CreatePromptRouterErrorBody",
+    "CreatePromptVersionErrorBody",
+    "CreateProvisionedModelThroughput2ErrorBody",
+    "CreateProvisionedModelThroughputErrorBody",
+    "CreateRegistryErrorBody",
+    "CreateRegistryRecordErrorBody",
+    "CreateRetrievalInstructionErrorBody",
+    "CreateRetrievalInstructionVersionErrorBody",
+    "CreateSessionErrorBody",
+    "CreateVpcConfigurationErrorBody",
+    "CreateWorkloadIdentityErrorBody",
+    "DeleteAbTestErrorBody",
+    "DeleteAgentActionGroupErrorBody",
+    "DeleteAgentAliasErrorBody",
+    "DeleteAgentErrorBody",
+    "DeleteAgentMemoryErrorBody",
+    "DeleteAgentRuntimeEndpointErrorBody",
+    "DeleteAgentRuntimeErrorBody",
+    "DeleteAgentVersionErrorBody",
+    "DeleteApiKeyCredentialProviderErrorBody",
+    "DeleteAutomatedReasoningPolicyBuildWorkflowErrorBody",
+    "DeleteAutomatedReasoningPolicyErrorBody",
+    "DeleteAutomatedReasoningPolicyTestCaseErrorBody",
+    "DeleteBatchEvaluationErrorBody",
+    "DeleteBlueprintErrorBody",
+    "DeleteBrowserErrorBody",
+    "DeleteBrowserProfileErrorBody",
+    "DeleteCapacityProviderErrorBody",
+    "DeleteCapacityProviderSessionErrorBody",
+    "DeleteCodeInterpreterErrorBody",
+    "DeleteConfigurationBundleErrorBody",
+    "DeleteConsentPortalErrorBody",
+    "DeleteCustomModelDeploymentErrorBody",
+    "DeleteCustomModelErrorBody",
+    "DeleteDataAutomationLibraryErrorBody",
+    "DeleteDataAutomationProjectErrorBody",
+    "DeleteDataSourceErrorBody",
+    "DeleteDatasetErrorBody",
+    "DeleteDatasetExamplesErrorBody",
+    "DeleteEnforcedGuardrailConfigurationErrorBody",
+    "DeleteEvaluatorErrorBody",
+    "DeleteEventErrorBody",
+    "DeleteFlowAliasErrorBody",
+    "DeleteFlowErrorBody",
+    "DeleteFlowVersionErrorBody",
+    "DeleteFoundationModelAgreementErrorBody",
+    "DeleteGatewayErrorBody",
+    "DeleteGatewayRateLimitErrorBody",
+    "DeleteGatewayRuleErrorBody",
+    "DeleteGatewayTargetErrorBody",
+    "DeleteGuardrailErrorBody",
+    "DeleteHarnessEndpointErrorBody",
+    "DeleteHarnessErrorBody",
+    "DeleteImportedModelErrorBody",
+    "DeleteInferenceProfileErrorBody",
+    "DeleteKnowledgeBaseDocumentsErrorBody",
+    "DeleteKnowledgeBaseErrorBody",
+    "DeleteMarketplaceModelEndpointErrorBody",
+    "DeleteMemoryErrorBody",
+    "DeleteMemoryRecordErrorBody",
+    "DeleteModelInvocationLoggingConfigurationErrorBody",
+    "DeleteOauth2CredentialProviderErrorBody",
+    "DeleteOnlineEvaluationConfigErrorBody",
+    "DeletePaymentConnectorErrorBody",
+    "DeletePaymentCredentialProviderErrorBody",
+    "DeletePaymentInstrumentErrorBody",
+    "DeletePaymentManagerErrorBody",
+    "DeletePaymentSessionErrorBody",
+    "DeletePolicyEngineErrorBody",
+    "DeletePolicyErrorBody",
+    "DeletePromptErrorBody",
+    "DeletePromptRouterErrorBody",
+    "DeleteProvisionedModelThroughputErrorBody",
+    "DeleteRecommendationErrorBody",
+    "DeleteRegistryErrorBody",
+    "DeleteRegistryRecordErrorBody",
+    "DeleteResourcePolicyAmazonBedrockResourcePolicyApiErrorBody",
+    "DeleteResourcePolicyErrorBody",
+    "DeleteRetrievalInstructionErrorBody",
+    "DeleteSessionErrorBody",
+    "DeleteVpcConfigurationErrorBody",
+    "DeleteWorkloadIdentityErrorBody",
+    "DeregisterMarketplaceModelEndpointErrorBody",
+    "DisassociateAgentCollaboratorErrorBody",
+    "DisassociateAgentKnowledgeBaseErrorBody",
+    "EndSessionErrorBody",
+    "EvaluateErrorBody",
+    "ExportAutomatedReasoningPolicyVersionErrorBody",
+    "GenerateQueryErrorBody",
+    "GetAbTestErrorBody",
+    "GetAccountDataRetentionErrorBody",
+    "GetAdvancedPromptOptimizationJobErrorBody",
+    "GetAgentActionGroupErrorBody",
+    "GetAgentAliasErrorBody",
+    "GetAgentCardErrorBody",
+    "GetAgentCollaboratorErrorBody",
+    "GetAgentErrorBody",
+    "GetAgentKnowledgeBaseErrorBody",
+    "GetAgentMemoryErrorBody",
+    "GetAgentRuntimeEndpointErrorBody",
+    "GetAgentRuntimeErrorBody",
+    "GetAgentVersionErrorBody",
+    "GetApiKeyCredentialProviderErrorBody",
+    "GetAsyncInvokeErrorBody",
+    "GetAutomatedReasoningPolicyAnnotationsErrorBody",
+    "GetAutomatedReasoningPolicyBuildWorkflowErrorBody",
+    "GetAutomatedReasoningPolicyBuildWorkflowResultAssetsErrorBody",
+    "GetAutomatedReasoningPolicyErrorBody",
+    "GetAutomatedReasoningPolicyNextScenarioErrorBody",
+    "GetAutomatedReasoningPolicyTestCaseErrorBody",
+    "GetAutomatedReasoningPolicyTestResultErrorBody",
+    "GetBatchEvaluationErrorBody",
+    "GetBlueprintErrorBody",
+    "GetBlueprintOptimizationStatusErrorBody",
+    "GetBrowserErrorBody",
+    "GetBrowserProfileErrorBody",
+    "GetBrowserSessionErrorBody",
+    "GetCapacityProviderErrorBody",
+    "GetCodeInterpreterErrorBody",
+    "GetCodeInterpreterSessionErrorBody",
+    "GetConfigurationBundleErrorBody",
+    "GetConfigurationBundleVersionErrorBody",
+    "GetConsentPortalErrorBody",
+    "GetCustomModelDeploymentErrorBody",
+    "GetCustomModelErrorBody",
+    "GetDataAutomationLibraryEntityErrorBody",
+    "GetDataAutomationLibraryErrorBody",
+    "GetDataAutomationLibraryIngestionJobErrorBody",
+    "GetDataAutomationProjectErrorBody",
+    "GetDataAutomationStatusErrorBody",
+    "GetDataSourceErrorBody",
+    "GetDatasetErrorBody",
+    "GetDocumentContentErrorBody",
+    "GetEvaluationJobErrorBody",
+    "GetEvaluatorErrorBody",
+    "GetEventErrorBody",
+    "GetExecutionFlowSnapshotErrorBody",
+    "GetFlowAliasErrorBody",
+    "GetFlowErrorBody",
+    "GetFlowExecutionErrorBody",
+    "GetFlowVersionErrorBody",
+    "GetFoundationModelAvailabilityErrorBody",
+    "GetFoundationModelErrorBody",
+    "GetGatewayErrorBody",
+    "GetGatewayRateLimitErrorBody",
+    "GetGatewayRuleErrorBody",
+    "GetGatewayTargetErrorBody",
+    "GetGuardrailErrorBody",
+    "GetHarnessEndpointErrorBody",
+    "GetHarnessErrorBody",
+    "GetImportedModelErrorBody",
+    "GetInferenceProfileErrorBody",
+    "GetIngestedDocumentAclErrorBody",
+    "GetIngestionJobErrorBody",
+    "GetInvocationStepErrorBody",
+    "GetKnowledgeBaseDocumentsErrorBody",
+    "GetKnowledgeBaseErrorBody",
+    "GetMarketplaceModelEndpointErrorBody",
+    "GetMemoryErrorBody",
+    "GetMemoryRecord2ErrorBody",
+    "GetMemoryRecordErrorBody",
+    "GetModelCopyJobErrorBody",
+    "GetModelCustomizationJobErrorBody",
+    "GetModelImportJobErrorBody",
+    "GetModelInvocationJobErrorBody",
+    "GetModelInvocationLoggingConfigurationErrorBody",
+    "GetOauth2CredentialProviderErrorBody",
+    "GetOnlineEvaluationConfigErrorBody",
+    "GetPaymentConnectorErrorBody",
+    "GetPaymentCredentialProviderErrorBody",
+    "GetPaymentInstrumentBalanceErrorBody",
+    "GetPaymentInstrumentErrorBody",
+    "GetPaymentManagerErrorBody",
+    "GetPaymentSessionErrorBody",
+    "GetPolicyEngineErrorBody",
+    "GetPolicyEngineSummaryErrorBody",
+    "GetPolicyErrorBody",
+    "GetPolicyGenerationErrorBody",
+    "GetPolicyGenerationSummaryErrorBody",
+    "GetPolicySummaryErrorBody",
+    "GetPromptErrorBody",
+    "GetPromptRouterErrorBody",
+    "GetProvisionedModelThroughputErrorBody",
+    "GetRecommendationErrorBody",
+    "GetRegistryErrorBody",
+    "GetRegistryRecordErrorBody",
+    "GetResourceApiKeyErrorBody",
+    "GetResourceOauth2TokenErrorBody",
+    "GetResourcePaymentTokenErrorBody",
+    "GetResourcePolicy1ErrorBody",
+    "GetResourcePolicyErrorBody",
+    "GetRetrievalInstructionErrorBody",
+    "GetSessionErrorBody",
+    "GetTokenVaultErrorBody",
+    "GetUseCaseForModelAccessErrorBody",
+    "GetVpcConfigurationErrorBody",
+    "GetWorkloadAccessTokenErrorBody",
+    "GetWorkloadAccessTokenForJwtErrorBody",
+    "GetWorkloadAccessTokenForUserIdErrorBody",
+    "GetWorkloadIdentityErrorBody",
+    "IngestDataErrorBody",
+    "IngestKnowledgeBaseDocumentsErrorBody",
+    "InvokeAgentErrorBody",
+    "InvokeAgentRuntimeCommandErrorBody",
+    "InvokeAgentRuntimeErrorBody",
+    "InvokeBlueprintOptimizationAsyncErrorBody",
+    "InvokeBrowserErrorBody",
+    "InvokeCodeInterpreterErrorBody",
+    "InvokeDataAutomationAsyncErrorBody",
+    "InvokeDataAutomationErrorBody",
+    "InvokeDataAutomationLibraryIngestionJobErrorBody",
+    "InvokeFlowErrorBody",
+    "InvokeGuardrailChecksErrorBody",
+    "InvokeHarnessErrorBody",
+    "InvokeInlineAgentErrorBody",
+    "InvokeModelErrorBody",
+    "InvokeModelWithBidirectionalStreamErrorBody",
+    "InvokeModelWithResponseStreamErrorBody",
+    "InvokeWebSearchErrorBody",
+    "ListAbTestsErrorBody",
+    "ListActorsErrorBody",
+    "ListAdvancedPromptOptimizationJobsErrorBody",
+    "ListAgentActionGroupsErrorBody",
+    "ListAgentAliasesErrorBody",
+    "ListAgentCollaboratorsErrorBody",
+    "ListAgentKnowledgeBasesErrorBody",
+    "ListAgentRuntimeEndpointsErrorBody",
+    "ListAgentRuntimeVersionsByCapacityProviderErrorBody",
+    "ListAgentRuntimeVersionsErrorBody",
+    "ListAgentRuntimesErrorBody",
+    "ListAgentVersionsErrorBody",
+    "ListAgentsErrorBody",
+    "ListApiKeyCredentialProvidersErrorBody",
+    "ListAsyncInvokesErrorBody",
+    "ListAutomatedReasoningPoliciesErrorBody",
+    "ListAutomatedReasoningPolicyBuildWorkflowsErrorBody",
+    "ListAutomatedReasoningPolicyTestCasesErrorBody",
+    "ListAutomatedReasoningPolicyTestResultsErrorBody",
+    "ListBatchEvaluationsErrorBody",
+    "ListBlueprintsErrorBody",
+    "ListBrowserProfilesErrorBody",
+    "ListBrowserSessionsErrorBody",
+    "ListBrowsersErrorBody",
+    "ListCapacityProvidersErrorBody",
+    "ListCodeInterpreterSessionsErrorBody",
+    "ListCodeInterpretersErrorBody",
+    "ListConfigurationBundleVersionsErrorBody",
+    "ListConfigurationBundlesErrorBody",
+    "ListConsentPortalsErrorBody",
+    "ListCustomModelDeploymentsErrorBody",
+    "ListCustomModelsErrorBody",
+    "ListDataAutomationLibrariesErrorBody",
+    "ListDataAutomationLibraryEntitiesErrorBody",
+    "ListDataAutomationLibraryIngestionJobsErrorBody",
+    "ListDataAutomationProjectsErrorBody",
+    "ListDataSourcesErrorBody",
+    "ListDatasetExamplesErrorBody",
+    "ListDatasetVersionsErrorBody",
+    "ListDatasetsErrorBody",
+    "ListEnforcedGuardrailsConfigurationErrorBody",
+    "ListEvaluationJobsErrorBody",
+    "ListEvaluatorsErrorBody",
+    "ListEventsErrorBody",
+    "ListFlowAliasesErrorBody",
+    "ListFlowExecutionEventsErrorBody",
+    "ListFlowExecutionsErrorBody",
+    "ListFlowVersionsErrorBody",
+    "ListFlowsErrorBody",
+    "ListFoundationModelAgreementOffersErrorBody",
+    "ListFoundationModelsErrorBody",
+    "ListGatewayRateLimitsErrorBody",
+    "ListGatewayRulesErrorBody",
+    "ListGatewayTargetsErrorBody",
+    "ListGatewaysErrorBody",
+    "ListGuardrailsErrorBody",
+    "ListHarnessEndpointsErrorBody",
+    "ListHarnessVersionsErrorBody",
+    "ListHarnessesErrorBody",
+    "ListImportedModelsErrorBody",
+    "ListInferenceProfilesErrorBody",
+    "ListIngestionJobsErrorBody",
+    "ListInvocationStepsErrorBody",
+    "ListInvocationsErrorBody",
+    "ListKnowledgeBaseDocumentsErrorBody",
+    "ListKnowledgeBasesErrorBody",
+    "ListMarketplaceModelEndpointsErrorBody",
+    "ListMemoriesErrorBody",
+    "ListMemoryExtractionJobsErrorBody",
+    "ListMemoryRecordsErrorBody",
+    "ListModelCopyJobsErrorBody",
+    "ListModelCustomizationJobsErrorBody",
+    "ListModelImportJobsErrorBody",
+    "ListModelInvocationJobsErrorBody",
+    "ListOauth2CredentialProvidersErrorBody",
+    "ListOnlineEvaluationConfigsErrorBody",
+    "ListPaymentConnectorsErrorBody",
+    "ListPaymentCredentialProvidersErrorBody",
+    "ListPaymentInstrumentsErrorBody",
+    "ListPaymentManagersErrorBody",
+    "ListPaymentSessionsErrorBody",
+    "ListPoliciesErrorBody",
+    "ListPolicyEngineSummariesErrorBody",
+    "ListPolicyEnginesErrorBody",
+    "ListPolicyGenerationAssetsErrorBody",
+    "ListPolicyGenerationSummariesErrorBody",
+    "ListPolicyGenerationsErrorBody",
+    "ListPolicySummariesErrorBody",
+    "ListPromptRoutersErrorBody",
+    "ListPromptsErrorBody",
+    "ListProvisionedModelThroughputs2ErrorBody",
+    "ListProvisionedModelThroughputsErrorBody",
+    "ListRecommendationsErrorBody",
+    "ListRegistriesErrorBody",
+    "ListRegistryRecordsErrorBody",
+    "ListRetrievalInstructionVersionsErrorBody",
+    "ListRetrievalInstructionsErrorBody",
+    "ListSessionsAmazonBedrockSessionsApiErrorBody",
+    "ListSessionsErrorBody",
+    "ListTagsForResourceAmazonBedrockOperationsApiErrorBody",
+    "ListTagsForResourceAmazonBedrockOperationsApiPostErrorBody",
+    "ListTagsForResourceErrorBody",
+    "ListVpcConfigurationsErrorBody",
+    "ListWorkloadIdentitiesErrorBody",
+    "OptimizePromptErrorBody",
+    "PrepareAgentErrorBody",
+    "PrepareFlowErrorBody",
+    "ProcessPaymentErrorBody",
+    "PutAccountDataRetentionErrorBody",
+    "PutEnforcedGuardrailConfigurationErrorBody",
+    "PutInvocationStepErrorBody",
+    "PutModelInvocationLoggingConfigurationErrorBody",
+    "PutResourcePolicyAmazonBedrockResourcePolicyApiErrorBody",
+    "PutResourcePolicyErrorBody",
+    "PutUseCaseForModelAccessErrorBody",
+    "RegisterMarketplaceModelEndpointErrorBody",
+    "RerankErrorBody",
+    "ResetTokenVaultKeyMaterialErrorBody",
+    "RetrieveAndGenerateErrorBody",
+    "RetrieveAndGenerateStreamErrorBody",
+    "RetrieveErrorBody",
+    "RetrieveMemoryRecordsErrorBody",
+    "RotatePaymentConnectorCredentialsErrorBody",
+    "SaveBrowserSessionProfileErrorBody",
+    "SearchRegistryRecordsErrorBody",
+    "SetTokenVaultCmkErrorBody",
+    "StartAsyncInvokeErrorBody",
+    "StartAutomatedReasoningPolicyBuildWorkflowErrorBody",
+    "StartAutomatedReasoningPolicyTestWorkflowErrorBody",
+    "StartBatchEvaluationErrorBody",
+    "StartBrowserSessionErrorBody",
+    "StartCodeInterpreterSessionErrorBody",
+    "StartFlowExecutionErrorBody",
+    "StartIngestionJobErrorBody",
+    "StartMemoryExtractionJobErrorBody",
+    "StartPolicyGenerationErrorBody",
+    "StartRecommendationErrorBody",
+    "StopAdvancedPromptOptimizationJobErrorBody",
+    "StopBatchEvaluationErrorBody",
+    "StopBrowserSessionErrorBody",
+    "StopCodeInterpreterSessionErrorBody",
+    "StopEvaluationJobErrorBody",
+    "StopFlowExecutionErrorBody",
+    "StopIngestionJobErrorBody",
+    "StopModelCustomizationJobErrorBody",
+    "StopModelInvocationJobErrorBody",
+    "StopRuntimeSessionErrorBody",
+    "SubmitRegistryRecordForApprovalErrorBody",
+    "SynchronizeGatewayTargetsErrorBody",
+    "TagResourceAmazonBedrockOperationsApiErrorBody",
+    "TagResourceAmazonBedrockOperationsApiVariantDygmknErrorBody",
+    "TagResourceErrorBody",
+    "UntagResourceAmazonBedrockOperationsApiErrorBody",
+    "UntagResourceAmazonBedrockOperationsApiPostErrorBody",
+    "UntagResourceErrorBody",
+    "UpdateAbTestErrorBody",
+    "UpdateAgentActionGroupErrorBody",
+    "UpdateAgentAliasErrorBody",
+    "UpdateAgentCollaboratorErrorBody",
+    "UpdateAgentErrorBody",
+    "UpdateAgentKnowledgeBaseErrorBody",
+    "UpdateAgentRuntimeEndpointErrorBody",
+    "UpdateAgentRuntimeErrorBody",
+    "UpdateApiKeyCredentialProviderErrorBody",
+    "UpdateAutomatedReasoningPolicyAnnotationsErrorBody",
+    "UpdateAutomatedReasoningPolicyErrorBody",
+    "UpdateAutomatedReasoningPolicyTestCaseErrorBody",
+    "UpdateBlueprintErrorBody",
+    "UpdateBrowserStreamErrorBody",
+    "UpdateCapacityProviderErrorBody",
+    "UpdateConfigurationBundleErrorBody",
+    "UpdateConsentPortalErrorBody",
+    "UpdateCustomModelDeploymentErrorBody",
+    "UpdateDataAutomationLibraryErrorBody",
+    "UpdateDataAutomationProjectErrorBody",
+    "UpdateDataSourceErrorBody",
+    "UpdateDatasetErrorBody",
+    "UpdateDatasetExamplesErrorBody",
+    "UpdateEvaluatorErrorBody",
+    "UpdateFlowAliasErrorBody",
+    "UpdateFlowErrorBody",
+    "UpdateGatewayErrorBody",
+    "UpdateGatewayRateLimitErrorBody",
+    "UpdateGatewayRuleErrorBody",
+    "UpdateGatewayTargetErrorBody",
+    "UpdateGuardrailErrorBody",
+    "UpdateHarnessEndpointErrorBody",
+    "UpdateHarnessErrorBody",
+    "UpdateKnowledgeBaseErrorBody",
+    "UpdateMarketplaceModelEndpointErrorBody",
+    "UpdateMemoryErrorBody",
+    "UpdateOauth2CredentialProviderErrorBody",
+    "UpdateOnlineEvaluationConfigErrorBody",
+    "UpdatePaymentConnectorErrorBody",
+    "UpdatePaymentCredentialProviderErrorBody",
+    "UpdatePaymentManagerErrorBody",
+    "UpdatePolicyEngineErrorBody",
+    "UpdatePolicyErrorBody",
+    "UpdatePromptErrorBody",
+    "UpdateProvisionedModelThroughputErrorBody",
+    "UpdateRegistryErrorBody",
+    "UpdateRegistryRecordErrorBody",
+    "UpdateRegistryRecordStatusErrorBody",
+    "UpdateRetrievalInstructionErrorBody",
+    "UpdateSessionErrorBody",
+    "UpdateWorkloadIdentityErrorBody",
+    "ValidateFlowDefinitionErrorBody",
+    "add_dataset_examples_error_mapper",
+    "agentic_retrieve_stream_error_mapper",
+    "apply_guardrail_error_mapper",
+    "associate_agent_collaborator_error_mapper",
+    "associate_agent_knowledge_base_error_mapper",
+    "batch_create_memory_records_error_mapper",
+    "batch_delete_advanced_prompt_optimization_job_error_mapper",
+    "batch_delete_evaluation_job_error_mapper",
+    "batch_delete_memory_records_error_mapper",
+    "batch_put_gateway_rate_limits_error_mapper",
+    "batch_update_memory_records_error_mapper",
+    "cancel_automated_reasoning_policy_build_workflow_error_mapper",
+    "check_ingested_document_acl_error_mapper",
+    "complete_resource_token_auth_error_mapper",
+    "converse_error_mapper",
+    "converse_stream_error_mapper",
+    "copy_blueprint_stage_error_mapper",
+    "count_tokens_error_mapper",
+    "create_ab_test_error_mapper",
+    "create_advanced_prompt_optimization_job_error_mapper",
+    "create_agent_action_group_error_mapper",
+    "create_agent_alias_error_mapper",
+    "create_agent_error_mapper",
+    "create_agent_runtime_endpoint_error_mapper",
+    "create_agent_runtime_error_mapper",
+    "create_api_key_credential_provider_error_mapper",
+    "create_automated_reasoning_policy_error_mapper",
+    "create_automated_reasoning_policy_test_case_error_mapper",
+    "create_automated_reasoning_policy_version2_error_mapper",
+    "create_automated_reasoning_policy_version_error_mapper",
+    "create_blueprint_error_mapper",
+    "create_blueprint_version_error_mapper",
+    "create_browser_error_mapper",
+    "create_browser_profile_error_mapper",
+    "create_capacity_provider_error_mapper",
+    "create_code_interpreter_error_mapper",
+    "create_configuration_bundle_error_mapper",
+    "create_consent_portal_error_mapper",
+    "create_custom_model_deployment_error_mapper",
+    "create_custom_model_error_mapper",
+    "create_data_automation_library_error_mapper",
+    "create_data_automation_project_error_mapper",
+    "create_data_source_error_mapper",
+    "create_dataset_error_mapper",
+    "create_dataset_version_error_mapper",
+    "create_evaluation_job_error_mapper",
+    "create_evaluator_error_mapper",
+    "create_event_error_mapper",
+    "create_flow_alias_error_mapper",
+    "create_flow_error_mapper",
+    "create_flow_version_error_mapper",
+    "create_foundation_model_agreement_error_mapper",
+    "create_gateway_error_mapper",
+    "create_gateway_rate_limit_error_mapper",
+    "create_gateway_rule_error_mapper",
+    "create_gateway_target_error_mapper",
+    "create_guardrail_error_mapper",
+    "create_guardrail_version_error_mapper",
+    "create_harness_endpoint_error_mapper",
+    "create_harness_error_mapper",
+    "create_inference_profile_error_mapper",
+    "create_invocation_error_mapper",
+    "create_knowledge_base_error_mapper",
+    "create_marketplace_model_endpoint_error_mapper",
+    "create_memory_error_mapper",
+    "create_model_copy_job_error_mapper",
+    "create_model_customization_job_error_mapper",
+    "create_model_import_job_error_mapper",
+    "create_model_invocation_job_error_mapper",
+    "create_oauth2_credential_provider_error_mapper",
+    "create_online_evaluation_config_error_mapper",
+    "create_payment_connector_error_mapper",
+    "create_payment_credential_provider_error_mapper",
+    "create_payment_instrument_error_mapper",
+    "create_payment_manager_error_mapper",
+    "create_payment_session_error_mapper",
+    "create_policy_engine_error_mapper",
+    "create_policy_error_mapper",
+    "create_prompt_error_mapper",
+    "create_prompt_router_error_mapper",
+    "create_prompt_version_error_mapper",
+    "create_provisioned_model_throughput2_error_mapper",
+    "create_provisioned_model_throughput_error_mapper",
+    "create_registry_error_mapper",
+    "create_registry_record_error_mapper",
+    "create_retrieval_instruction_error_mapper",
+    "create_retrieval_instruction_version_error_mapper",
+    "create_session_error_mapper",
+    "create_vpc_configuration_error_mapper",
+    "create_workload_identity_error_mapper",
+    "delete_ab_test_error_mapper",
+    "delete_agent_action_group_error_mapper",
+    "delete_agent_alias_error_mapper",
+    "delete_agent_error_mapper",
+    "delete_agent_memory_error_mapper",
+    "delete_agent_runtime_endpoint_error_mapper",
+    "delete_agent_runtime_error_mapper",
+    "delete_agent_version_error_mapper",
+    "delete_api_key_credential_provider_error_mapper",
+    "delete_automated_reasoning_policy_build_workflow_error_mapper",
+    "delete_automated_reasoning_policy_error_mapper",
+    "delete_automated_reasoning_policy_test_case_error_mapper",
+    "delete_batch_evaluation_error_mapper",
+    "delete_blueprint_error_mapper",
+    "delete_browser_error_mapper",
+    "delete_browser_profile_error_mapper",
+    "delete_capacity_provider_error_mapper",
+    "delete_capacity_provider_session_error_mapper",
+    "delete_code_interpreter_error_mapper",
+    "delete_configuration_bundle_error_mapper",
+    "delete_consent_portal_error_mapper",
+    "delete_custom_model_deployment_error_mapper",
+    "delete_custom_model_error_mapper",
+    "delete_data_automation_library_error_mapper",
+    "delete_data_automation_project_error_mapper",
+    "delete_data_source_error_mapper",
+    "delete_dataset_error_mapper",
+    "delete_dataset_examples_error_mapper",
+    "delete_enforced_guardrail_configuration_error_mapper",
+    "delete_evaluator_error_mapper",
+    "delete_event_error_mapper",
+    "delete_flow_alias_error_mapper",
+    "delete_flow_error_mapper",
+    "delete_flow_version_error_mapper",
+    "delete_foundation_model_agreement_error_mapper",
+    "delete_gateway_error_mapper",
+    "delete_gateway_rate_limit_error_mapper",
+    "delete_gateway_rule_error_mapper",
+    "delete_gateway_target_error_mapper",
+    "delete_guardrail_error_mapper",
+    "delete_harness_endpoint_error_mapper",
+    "delete_harness_error_mapper",
+    "delete_imported_model_error_mapper",
+    "delete_inference_profile_error_mapper",
+    "delete_knowledge_base_documents_error_mapper",
+    "delete_knowledge_base_error_mapper",
+    "delete_marketplace_model_endpoint_error_mapper",
+    "delete_memory_error_mapper",
+    "delete_memory_record_error_mapper",
+    "delete_model_invocation_logging_configuration_error_mapper",
+    "delete_oauth2_credential_provider_error_mapper",
+    "delete_online_evaluation_config_error_mapper",
+    "delete_payment_connector_error_mapper",
+    "delete_payment_credential_provider_error_mapper",
+    "delete_payment_instrument_error_mapper",
+    "delete_payment_manager_error_mapper",
+    "delete_payment_session_error_mapper",
+    "delete_policy_engine_error_mapper",
+    "delete_policy_error_mapper",
+    "delete_prompt_error_mapper",
+    "delete_prompt_router_error_mapper",
+    "delete_provisioned_model_throughput_error_mapper",
+    "delete_recommendation_error_mapper",
+    "delete_registry_error_mapper",
+    "delete_registry_record_error_mapper",
+    "delete_resource_policy_amazon_bedrock_resource_policy_api_error_mapper",
+    "delete_resource_policy_error_mapper",
+    "delete_retrieval_instruction_error_mapper",
+    "delete_session_error_mapper",
+    "delete_vpc_configuration_error_mapper",
+    "delete_workload_identity_error_mapper",
+    "deregister_marketplace_model_endpoint_error_mapper",
+    "disassociate_agent_collaborator_error_mapper",
+    "disassociate_agent_knowledge_base_error_mapper",
+    "end_session_error_mapper",
+    "evaluate_error_mapper",
+    "export_automated_reasoning_policy_version_error_mapper",
+    "generate_query_error_mapper",
+    "get_ab_test_error_mapper",
+    "get_account_data_retention_error_mapper",
+    "get_advanced_prompt_optimization_job_error_mapper",
+    "get_agent_action_group_error_mapper",
+    "get_agent_alias_error_mapper",
+    "get_agent_card_error_mapper",
+    "get_agent_collaborator_error_mapper",
+    "get_agent_error_mapper",
+    "get_agent_knowledge_base_error_mapper",
+    "get_agent_memory_error_mapper",
+    "get_agent_runtime_endpoint_error_mapper",
+    "get_agent_runtime_error_mapper",
+    "get_agent_version_error_mapper",
+    "get_api_key_credential_provider_error_mapper",
+    "get_async_invoke_error_mapper",
+    "get_automated_reasoning_policy_annotations_error_mapper",
+    "get_automated_reasoning_policy_build_workflow_error_mapper",
+    "get_automated_reasoning_policy_build_workflow_result_assets_error_mapper",
+    "get_automated_reasoning_policy_error_mapper",
+    "get_automated_reasoning_policy_next_scenario_error_mapper",
+    "get_automated_reasoning_policy_test_case_error_mapper",
+    "get_automated_reasoning_policy_test_result_error_mapper",
+    "get_batch_evaluation_error_mapper",
+    "get_blueprint_error_mapper",
+    "get_blueprint_optimization_status_error_mapper",
+    "get_browser_error_mapper",
+    "get_browser_profile_error_mapper",
+    "get_browser_session_error_mapper",
+    "get_capacity_provider_error_mapper",
+    "get_code_interpreter_error_mapper",
+    "get_code_interpreter_session_error_mapper",
+    "get_configuration_bundle_error_mapper",
+    "get_configuration_bundle_version_error_mapper",
+    "get_consent_portal_error_mapper",
+    "get_custom_model_deployment_error_mapper",
+    "get_custom_model_error_mapper",
+    "get_data_automation_library_entity_error_mapper",
+    "get_data_automation_library_error_mapper",
+    "get_data_automation_library_ingestion_job_error_mapper",
+    "get_data_automation_project_error_mapper",
+    "get_data_automation_status_error_mapper",
+    "get_data_source_error_mapper",
+    "get_dataset_error_mapper",
+    "get_document_content_error_mapper",
+    "get_evaluation_job_error_mapper",
+    "get_evaluator_error_mapper",
+    "get_event_error_mapper",
+    "get_execution_flow_snapshot_error_mapper",
+    "get_flow_alias_error_mapper",
+    "get_flow_error_mapper",
+    "get_flow_execution_error_mapper",
+    "get_flow_version_error_mapper",
+    "get_foundation_model_availability_error_mapper",
+    "get_foundation_model_error_mapper",
+    "get_gateway_error_mapper",
+    "get_gateway_rate_limit_error_mapper",
+    "get_gateway_rule_error_mapper",
+    "get_gateway_target_error_mapper",
+    "get_guardrail_error_mapper",
+    "get_harness_endpoint_error_mapper",
+    "get_harness_error_mapper",
+    "get_imported_model_error_mapper",
+    "get_inference_profile_error_mapper",
+    "get_ingested_document_acl_error_mapper",
+    "get_ingestion_job_error_mapper",
+    "get_invocation_step_error_mapper",
+    "get_knowledge_base_documents_error_mapper",
+    "get_knowledge_base_error_mapper",
+    "get_marketplace_model_endpoint_error_mapper",
+    "get_memory_error_mapper",
+    "get_memory_record2_error_mapper",
+    "get_memory_record_error_mapper",
+    "get_model_copy_job_error_mapper",
+    "get_model_customization_job_error_mapper",
+    "get_model_import_job_error_mapper",
+    "get_model_invocation_job_error_mapper",
+    "get_model_invocation_logging_configuration_error_mapper",
+    "get_oauth2_credential_provider_error_mapper",
+    "get_online_evaluation_config_error_mapper",
+    "get_payment_connector_error_mapper",
+    "get_payment_credential_provider_error_mapper",
+    "get_payment_instrument_balance_error_mapper",
+    "get_payment_instrument_error_mapper",
+    "get_payment_manager_error_mapper",
+    "get_payment_session_error_mapper",
+    "get_policy_engine_error_mapper",
+    "get_policy_engine_summary_error_mapper",
+    "get_policy_error_mapper",
+    "get_policy_generation_error_mapper",
+    "get_policy_generation_summary_error_mapper",
+    "get_policy_summary_error_mapper",
+    "get_prompt_error_mapper",
+    "get_prompt_router_error_mapper",
+    "get_provisioned_model_throughput_error_mapper",
+    "get_recommendation_error_mapper",
+    "get_registry_error_mapper",
+    "get_registry_record_error_mapper",
+    "get_resource_api_key_error_mapper",
+    "get_resource_oauth2_token_error_mapper",
+    "get_resource_payment_token_error_mapper",
+    "get_resource_policy1_error_mapper",
+    "get_resource_policy_error_mapper",
+    "get_retrieval_instruction_error_mapper",
+    "get_session_error_mapper",
+    "get_token_vault_error_mapper",
+    "get_use_case_for_model_access_error_mapper",
+    "get_vpc_configuration_error_mapper",
+    "get_workload_access_token_error_mapper",
+    "get_workload_access_token_for_jwt_error_mapper",
+    "get_workload_access_token_for_user_id_error_mapper",
+    "get_workload_identity_error_mapper",
+    "ingest_data_error_mapper",
+    "ingest_knowledge_base_documents_error_mapper",
+    "invoke_agent_error_mapper",
+    "invoke_agent_runtime_command_error_mapper",
+    "invoke_agent_runtime_error_mapper",
+    "invoke_blueprint_optimization_async_error_mapper",
+    "invoke_browser_error_mapper",
+    "invoke_code_interpreter_error_mapper",
+    "invoke_data_automation_async_error_mapper",
+    "invoke_data_automation_error_mapper",
+    "invoke_data_automation_library_ingestion_job_error_mapper",
+    "invoke_flow_error_mapper",
+    "invoke_guardrail_checks_error_mapper",
+    "invoke_harness_error_mapper",
+    "invoke_inline_agent_error_mapper",
+    "invoke_model_error_mapper",
+    "invoke_model_with_bidirectional_stream_error_mapper",
+    "invoke_model_with_response_stream_error_mapper",
+    "invoke_web_search_error_mapper",
+    "list_ab_tests_error_mapper",
+    "list_actors_error_mapper",
+    "list_advanced_prompt_optimization_jobs_error_mapper",
+    "list_agent_action_groups_error_mapper",
+    "list_agent_aliases_error_mapper",
+    "list_agent_collaborators_error_mapper",
+    "list_agent_knowledge_bases_error_mapper",
+    "list_agent_runtime_endpoints_error_mapper",
+    "list_agent_runtime_versions_by_capacity_provider_error_mapper",
+    "list_agent_runtime_versions_error_mapper",
+    "list_agent_runtimes_error_mapper",
+    "list_agent_versions_error_mapper",
+    "list_agents_error_mapper",
+    "list_api_key_credential_providers_error_mapper",
+    "list_async_invokes_error_mapper",
+    "list_automated_reasoning_policies_error_mapper",
+    "list_automated_reasoning_policy_build_workflows_error_mapper",
+    "list_automated_reasoning_policy_test_cases_error_mapper",
+    "list_automated_reasoning_policy_test_results_error_mapper",
+    "list_batch_evaluations_error_mapper",
+    "list_blueprints_error_mapper",
+    "list_browser_profiles_error_mapper",
+    "list_browser_sessions_error_mapper",
+    "list_browsers_error_mapper",
+    "list_capacity_providers_error_mapper",
+    "list_code_interpreter_sessions_error_mapper",
+    "list_code_interpreters_error_mapper",
+    "list_configuration_bundle_versions_error_mapper",
+    "list_configuration_bundles_error_mapper",
+    "list_consent_portals_error_mapper",
+    "list_custom_model_deployments_error_mapper",
+    "list_custom_models_error_mapper",
+    "list_data_automation_libraries_error_mapper",
+    "list_data_automation_library_entities_error_mapper",
+    "list_data_automation_library_ingestion_jobs_error_mapper",
+    "list_data_automation_projects_error_mapper",
+    "list_data_sources_error_mapper",
+    "list_dataset_examples_error_mapper",
+    "list_dataset_versions_error_mapper",
+    "list_datasets_error_mapper",
+    "list_enforced_guardrails_configuration_error_mapper",
+    "list_evaluation_jobs_error_mapper",
+    "list_evaluators_error_mapper",
+    "list_events_error_mapper",
+    "list_flow_aliases_error_mapper",
+    "list_flow_execution_events_error_mapper",
+    "list_flow_executions_error_mapper",
+    "list_flow_versions_error_mapper",
+    "list_flows_error_mapper",
+    "list_foundation_model_agreement_offers_error_mapper",
+    "list_foundation_models_error_mapper",
+    "list_gateway_rate_limits_error_mapper",
+    "list_gateway_rules_error_mapper",
+    "list_gateway_targets_error_mapper",
+    "list_gateways_error_mapper",
+    "list_guardrails_error_mapper",
+    "list_harness_endpoints_error_mapper",
+    "list_harness_versions_error_mapper",
+    "list_harnesses_error_mapper",
+    "list_imported_models_error_mapper",
+    "list_inference_profiles_error_mapper",
+    "list_ingestion_jobs_error_mapper",
+    "list_invocation_steps_error_mapper",
+    "list_invocations_error_mapper",
+    "list_knowledge_base_documents_error_mapper",
+    "list_knowledge_bases_error_mapper",
+    "list_marketplace_model_endpoints_error_mapper",
+    "list_memories_error_mapper",
+    "list_memory_extraction_jobs_error_mapper",
+    "list_memory_records_error_mapper",
+    "list_model_copy_jobs_error_mapper",
+    "list_model_customization_jobs_error_mapper",
+    "list_model_import_jobs_error_mapper",
+    "list_model_invocation_jobs_error_mapper",
+    "list_oauth2_credential_providers_error_mapper",
+    "list_online_evaluation_configs_error_mapper",
+    "list_payment_connectors_error_mapper",
+    "list_payment_credential_providers_error_mapper",
+    "list_payment_instruments_error_mapper",
+    "list_payment_managers_error_mapper",
+    "list_payment_sessions_error_mapper",
+    "list_policies_error_mapper",
+    "list_policy_engine_summaries_error_mapper",
+    "list_policy_engines_error_mapper",
+    "list_policy_generation_assets_error_mapper",
+    "list_policy_generation_summaries_error_mapper",
+    "list_policy_generations_error_mapper",
+    "list_policy_summaries_error_mapper",
+    "list_prompt_routers_error_mapper",
+    "list_prompts_error_mapper",
+    "list_provisioned_model_throughputs2_error_mapper",
+    "list_provisioned_model_throughputs_error_mapper",
+    "list_recommendations_error_mapper",
+    "list_registries_error_mapper",
+    "list_registry_records_error_mapper",
+    "list_retrieval_instruction_versions_error_mapper",
+    "list_retrieval_instructions_error_mapper",
+    "list_sessions_amazon_bedrock_sessions_api_error_mapper",
+    "list_sessions_error_mapper",
+    "list_tags_for_resource_amazon_bedrock_operations_api_error_mapper",
+    "list_tags_for_resource_amazon_bedrock_operations_api_post_error_mapper",
+    "list_tags_for_resource_error_mapper",
+    "list_vpc_configurations_error_mapper",
+    "list_workload_identities_error_mapper",
+    "optimize_prompt_error_mapper",
+    "prepare_agent_error_mapper",
+    "prepare_flow_error_mapper",
+    "process_payment_error_mapper",
+    "put_account_data_retention_error_mapper",
+    "put_enforced_guardrail_configuration_error_mapper",
+    "put_invocation_step_error_mapper",
+    "put_model_invocation_logging_configuration_error_mapper",
+    "put_resource_policy_amazon_bedrock_resource_policy_api_error_mapper",
+    "put_resource_policy_error_mapper",
+    "put_use_case_for_model_access_error_mapper",
+    "register_marketplace_model_endpoint_error_mapper",
+    "rerank_error_mapper",
+    "reset_token_vault_key_material_error_mapper",
+    "retrieve_and_generate_error_mapper",
+    "retrieve_and_generate_stream_error_mapper",
+    "retrieve_error_mapper",
+    "retrieve_memory_records_error_mapper",
+    "rotate_payment_connector_credentials_error_mapper",
+    "save_browser_session_profile_error_mapper",
+    "search_registry_records_error_mapper",
+    "set_token_vault_cmk_error_mapper",
+    "start_async_invoke_error_mapper",
+    "start_automated_reasoning_policy_build_workflow_error_mapper",
+    "start_automated_reasoning_policy_test_workflow_error_mapper",
+    "start_batch_evaluation_error_mapper",
+    "start_browser_session_error_mapper",
+    "start_code_interpreter_session_error_mapper",
+    "start_flow_execution_error_mapper",
+    "start_ingestion_job_error_mapper",
+    "start_memory_extraction_job_error_mapper",
+    "start_policy_generation_error_mapper",
+    "start_recommendation_error_mapper",
+    "stop_advanced_prompt_optimization_job_error_mapper",
+    "stop_batch_evaluation_error_mapper",
+    "stop_browser_session_error_mapper",
+    "stop_code_interpreter_session_error_mapper",
+    "stop_evaluation_job_error_mapper",
+    "stop_flow_execution_error_mapper",
+    "stop_ingestion_job_error_mapper",
+    "stop_model_customization_job_error_mapper",
+    "stop_model_invocation_job_error_mapper",
+    "stop_runtime_session_error_mapper",
+    "submit_registry_record_for_approval_error_mapper",
+    "synchronize_gateway_targets_error_mapper",
+    "tag_resource_amazon_bedrock_operations_api_error_mapper",
+    "tag_resource_amazon_bedrock_operations_api_variant_dygmkn_error_mapper",
+    "tag_resource_error_mapper",
+    "untag_resource_amazon_bedrock_operations_api_error_mapper",
+    "untag_resource_amazon_bedrock_operations_api_post_error_mapper",
+    "untag_resource_error_mapper",
+    "update_ab_test_error_mapper",
+    "update_agent_action_group_error_mapper",
+    "update_agent_alias_error_mapper",
+    "update_agent_collaborator_error_mapper",
+    "update_agent_error_mapper",
+    "update_agent_knowledge_base_error_mapper",
+    "update_agent_runtime_endpoint_error_mapper",
+    "update_agent_runtime_error_mapper",
+    "update_api_key_credential_provider_error_mapper",
+    "update_automated_reasoning_policy_annotations_error_mapper",
+    "update_automated_reasoning_policy_error_mapper",
+    "update_automated_reasoning_policy_test_case_error_mapper",
+    "update_blueprint_error_mapper",
+    "update_browser_stream_error_mapper",
+    "update_capacity_provider_error_mapper",
+    "update_configuration_bundle_error_mapper",
+    "update_consent_portal_error_mapper",
+    "update_custom_model_deployment_error_mapper",
+    "update_data_automation_library_error_mapper",
+    "update_data_automation_project_error_mapper",
+    "update_data_source_error_mapper",
+    "update_dataset_error_mapper",
+    "update_dataset_examples_error_mapper",
+    "update_evaluator_error_mapper",
+    "update_flow_alias_error_mapper",
+    "update_flow_error_mapper",
+    "update_gateway_error_mapper",
+    "update_gateway_rate_limit_error_mapper",
+    "update_gateway_rule_error_mapper",
+    "update_gateway_target_error_mapper",
+    "update_guardrail_error_mapper",
+    "update_harness_endpoint_error_mapper",
+    "update_harness_error_mapper",
+    "update_knowledge_base_error_mapper",
+    "update_marketplace_model_endpoint_error_mapper",
+    "update_memory_error_mapper",
+    "update_oauth2_credential_provider_error_mapper",
+    "update_online_evaluation_config_error_mapper",
+    "update_payment_connector_error_mapper",
+    "update_payment_credential_provider_error_mapper",
+    "update_payment_manager_error_mapper",
+    "update_policy_engine_error_mapper",
+    "update_policy_error_mapper",
+    "update_prompt_error_mapper",
+    "update_provisioned_model_throughput_error_mapper",
+    "update_registry_error_mapper",
+    "update_registry_record_error_mapper",
+    "update_registry_record_status_error_mapper",
+    "update_retrieval_instruction_error_mapper",
+    "update_session_error_mapper",
+    "update_workload_identity_error_mapper",
+    "validate_flow_definition_error_mapper",
+]

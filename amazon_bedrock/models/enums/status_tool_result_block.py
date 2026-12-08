@@ -1,0 +1,19 @@
+from enum import Enum
+from typing import Annotated, TypeAlias
+
+from ...core import open_enum_validator
+
+
+class StatusToolResultBlock(str, Enum):
+    """The status for the tool result content block. This field is only supported by Amazon Nova and Anthropic Claude 3
+    and 4 models."""
+
+    SUCCESS = "success"
+    ERROR = "error"
+
+    __str__ = str.__str__
+
+
+StatusToolResultBlockOrStr: TypeAlias = Annotated[
+    StatusToolResultBlock | str, open_enum_validator(StatusToolResultBlock)
+]
